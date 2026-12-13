@@ -1,0 +1,890 @@
+/* INU Media workspace.
+   The site's own ink and orange carried into the admin, on a light ground so
+   long lists and enquiries stay easy to read inside WordPress. INU Display for
+   names, Archivo for everything else - the same self-hosted files the public
+   site loads.
+
+   The brief was extreme minimalness: nothing overwhelming, no filled buttons
+   where a word will do. So there is one accent, one rule weight, one type
+   scale, and an action is written as a word until it is the primary action on
+   the screen. The variable names are the workspace's shared role names. */
+
+.ww {
+  --cream: #F4F2EC;
+  --cream-light: #FAF9F5;
+  --cream-deep: #E9E6DD;
+  --beige: #D8D3C7;
+  --brown: #C25400;
+  --brown-light: #E06A05;
+  --brown-deep: #8F3F00;
+  --espresso: #0B0A09;
+  --muted: #5E5A52;
+  --gilt: #B05B1E;
+  --line: #E2DED4;
+  --paper: #FFFFFF;
+  --ok: #3F6B4A;
+  --bad: #9A3B24;
+
+  font-family: Archivo, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--espresso);
+  max-width: 1080px;
+}
+
+.ww *,
+.ww *::before,
+.ww *::after { box-sizing: border-box; }
+
+/* ------------------------------------------------------------- headings */
+
+.ww .ww-title {
+  font-family: INUDisplay, Archivo, sans-serif;
+  font-weight: 500;
+  font-size: 34px;
+  line-height: 1.15;
+  letter-spacing: -0.005em;
+  color: var(--espresso);
+  margin: 0 0 6px;
+  padding: 0;
+}
+
+.ww .ww-lede {
+  max-width: 68ch;
+  margin: 0 0 26px;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.ww .ww-h2 {
+  margin: 0 0 4px;
+  font-family: Archivo, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brown);
+}
+
+.ww .ww-note {
+  margin: 6px 0 0;
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.ww .ww-note code,
+.ww code {
+  background: var(--cream);
+  border-radius: 3px;
+  padding: 1px 5px;
+  font-size: 11px;
+  color: var(--brown-deep);
+}
+
+.ww .ww-crumb {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 300;
+}
+
+.ww .ww-crumb a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.ww .ww-crumb a:hover { color: var(--brown); }
+
+.ww .ww-footnote {
+  margin: 18px 0 0;
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--muted);
+}
+
+.ww .ww-count {
+  margin: 0 0 10px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ww .ww-empty {
+  margin: 30px 0;
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--muted);
+}
+
+/* -------------------------------------------------------------- actions */
+
+.ww .ww-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 28px;
+}
+
+.ww .ww-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--paper);
+  color: var(--espresso);
+  font-family: Archivo, sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+
+.ww .ww-btn:hover,
+.ww .ww-btn:focus {
+  border-color: var(--brown);
+  color: var(--brown);
+  background: var(--cream-light);
+  outline: none;
+}
+
+.ww .ww-btn-primary {
+  background: var(--brown);
+  border-color: var(--brown);
+  color: #fff;
+}
+
+.ww .ww-btn-primary:hover,
+.ww .ww-btn-primary:focus {
+  background: var(--brown-deep);
+  border-color: var(--brown-deep);
+  color: #fff;
+}
+
+/* An action that is not the main one on the screen is a word, not a button. */
+.ww .ww-quiet {
+  color: var(--muted);
+  font-size: 12px;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  cursor: pointer;
+}
+
+.ww .ww-quiet:hover,
+.ww .ww-quiet:focus {
+  color: var(--brown);
+  border-bottom-color: var(--brown);
+  outline: none;
+}
+
+.ww .ww-quiet.is-off {
+  color: #A39E93;
+  cursor: default;
+  pointer-events: none;
+}
+
+.ww .ww-flash {
+  margin: 0 0 20px;
+  padding: 10px 14px;
+  background: var(--cream-light);
+  border-left: 2px solid var(--brown);
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--brown-deep);
+}
+
+.ww .ww-tag {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border: 1px solid var(--beige);
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  vertical-align: 2px;
+}
+
+/* ------------------------------------------------- the page directory */
+
+.ww-dir {
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.ww-row {
+  position: relative;
+  border-bottom: 1px solid var(--line);
+}
+
+.ww-row:last-child { border-bottom: 0; }
+.ww-row:hover { background: var(--cream-light); }
+
+.ww-row-link {
+  display: block;
+  padding: 20px 100px 21px 22px;
+  text-decoration: none;
+}
+
+.ww-row-name {
+  display: block;
+  font-family: INUDisplay, Archivo, sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--espresso);
+}
+
+.ww-row-link:hover .ww-row-name,
+.ww-row-link:focus .ww-row-name { color: var(--brown); }
+
+.ww-row-lede {
+  max-width: 66ch;
+  margin: 5px 0 0;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.ww-row-aside {
+  position: absolute;
+  top: 24px;
+  right: 22px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+a.ww-row-aside:hover { color: var(--brown); }
+
+.ww-row.is-hidden .ww-row-name,
+.ww-row.is-hidden .ww-row-lede { opacity: .5; }
+
+.ww-row-other { background: var(--cream-light); }
+
+/* --------------------------------------------------------------- facts */
+
+.ww-facts {
+  margin: 0 0 26px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.ww-facts > div {
+  display: grid;
+  grid-template-columns: minmax(160px, .32fr) 1fr;
+  gap: 16px;
+  padding: 13px 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ww-facts > div:last-child { border-bottom: 0; }
+
+.ww-facts dt {
+  margin: 0;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ww-facts dd {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+/* -------------------------------------------------------------- panels */
+
+.ww-panel {
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  margin-bottom: 18px;
+}
+
+.ww-panel-lede {
+  max-width: 62ch;
+  margin: 8px 0 0;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.ww-panel-stat {
+  margin: 14px 0;
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--muted);
+}
+
+.ww-panel-stat strong {
+  font-family: INUDisplay, Archivo, sans-serif;
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--espresso);
+}
+
+/* ----------------------------------------------------------- settings */
+
+.ww-tabs {
+  display: flex;
+  gap: 26px;
+  margin: 0 0 26px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ww-tab {
+  padding: 0 0 10px;
+  border-bottom: 1px solid transparent;
+  margin-bottom: -1px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.ww-tab:hover,
+.ww-tab:focus { color: var(--brown); outline: none; }
+
+.ww-tab.is-current {
+  color: var(--espresso);
+  border-bottom-color: var(--brown);
+}
+
+/* -------------------------------------------------------- arrangement */
+
+.ww-arrange-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.ww-history {
+  display: flex;
+  gap: 18px;
+  margin: 0 0 26px;
+  flex: 0 0 auto;
+}
+
+.ww-group { margin-bottom: 30px; }
+.ww-group .ww-note { margin: 4px 0 12px; }
+
+.ww-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.ww-list-empty {
+  padding: 22px;
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--muted);
+}
+
+.ww-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  cursor: grab;
+}
+
+.ww-item:last-child { border-bottom: 0; }
+.ww-item:hover { background: var(--cream-light); }
+.ww-item.is-dragging { opacity: .35; }
+
+/* The row the dragged item would land above. */
+.ww-item.is-over { box-shadow: inset 0 2px 0 0 var(--brown); }
+
+/* Six dots, drawn rather than shipped as an image. */
+.ww-grip {
+  flex: 0 0 auto;
+  width: 10px;
+  height: 16px;
+  background-image: radial-gradient(var(--beige) 1.2px, transparent 1.2px);
+  background-size: 5px 5px;
+  background-position: 0 2px;
+}
+
+.ww-item-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ww-item-name {
+  font-family: INUDisplay, Archivo, sans-serif;
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--espresso);
+}
+
+.ww-item-route {
+  font-size: 11px;
+  color: var(--muted);
+  font-family: ui-monospace, Consolas, monospace;
+}
+
+.ww-item.is-hidden .ww-item-name,
+.ww-item.is-hidden .ww-item-route { opacity: .45; }
+
+.ww-item-act { flex: 0 0 auto; }
+
+.ww-add {
+  margin-top: 6px;
+  padding: 0;
+}
+
+.ww-add > summary {
+  display: inline-block;
+  font-size: 12px;
+  color: var(--muted);
+  cursor: pointer;
+  list-style: none;
+}
+
+.ww-add > summary::-webkit-details-marker { display: none; }
+.ww-add > summary::before { content: "+ "; color: var(--brown); }
+.ww-add > summary:hover { color: var(--brown); }
+
+.ww-add-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  align-items: end;
+  gap: 14px;
+  margin: 16px 0 8px;
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.ww-add-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ww-add-wide { grid-column: 1 / -1; }
+
+/* ------------------------------------------------------------- fields */
+
+.ww-form { max-width: 860px; }
+
+.ww .ww-field {
+  display: grid;
+  grid-template-columns: minmax(150px, .3fr) 1fr;
+  gap: 18px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ww .ww-field:last-of-type { border-bottom: 0; }
+
+.ww .ww-field > label {
+  padding-top: 7px;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ww .ww-field-stack {
+  display: block;
+  padding: 0 0 16px;
+  border-bottom: 0;
+}
+
+.ww .ww-field-stack > label {
+  display: block;
+  padding: 0 0 6px;
+}
+
+.ww .ww-field[hidden] { display: none; }
+
+.ww input[type="text"],
+.ww input[type="password"],
+.ww input[type="search"],
+.ww select,
+.ww textarea {
+  width: 100%;
+  max-width: 460px;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--paper);
+  color: var(--espresso);
+  font-family: Archivo, sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.5;
+  box-shadow: none;
+}
+
+.ww textarea {
+  max-width: 100%;
+  font-family: Archivo, sans-serif;
+  line-height: 1.65;
+  resize: vertical;
+}
+
+.ww input:focus,
+.ww select:focus,
+.ww textarea:focus {
+  border-color: var(--brown);
+  outline: none;
+  box-shadow: none;
+}
+
+.ww input::placeholder,
+.ww textarea::placeholder { color: #A39E93; }
+
+.ww .ww-toggle {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--espresso);
+  cursor: pointer;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.ww .ww-toggle input { width: auto; }
+.ww .ww-toggle em { font-style: normal; color: var(--muted); }
+
+.ww .ww-form-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 24px 0 0;
+}
+
+.ww .ww-result {
+  margin: 0 0 18px;
+  padding: 9px 13px;
+  background: var(--cream-light);
+  border-left: 2px solid var(--beige);
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--muted);
+}
+
+.ww .ww-result.is-ok { border-left-color: var(--ok); color: var(--ok); }
+.ww .ww-result.is-bad { border-left-color: var(--bad); color: var(--bad); }
+
+/* ----------------------------------------------------------- enquiries */
+
+.ww-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 0 0 20px;
+}
+
+.ww-filters input[type="search"] { max-width: 250px; min-width: 200px; }
+.ww-filters select { max-width: 160px; }
+
+.ww-inbox {
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.ww-inbox-row {
+  display: grid;
+  grid-template-columns: 118px minmax(180px, 1fr) 150px max-content max-content;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+  color: var(--espresso);
+  text-decoration: none;
+}
+
+.ww-inbox-row:last-child { border-bottom: 0; }
+
+.ww-inbox-row:hover,
+.ww-inbox-row:focus {
+  background: var(--cream-light);
+  outline: none;
+}
+
+/* An unopened enquiry is marked in the margin, not by shouting. */
+.ww-inbox-row.is-new { box-shadow: inset 2px 0 0 0 var(--brown); }
+
+.ww-ref {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.ww-ref small {
+  display: block;
+  margin-top: 3px;
+  font-family: Archivo, sans-serif;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--brown);
+}
+
+.ww-who {
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.ww-who small {
+  display: block;
+  margin-top: 2px;
+  overflow: hidden;
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ww-when {
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.ww-status,
+.ww-flag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 22px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ww-status--new { background: var(--brown); color: #fff; }
+.ww-status--in_progress { background: var(--cream-deep); color: var(--brown-deep); }
+.ww-status--resolved { background: var(--ok); color: #fff; }
+.ww-status--archived { background: transparent; border: 1px solid var(--line); color: var(--muted); }
+
+.ww-flag { border: 1px solid var(--gilt); color: var(--gilt); }
+
+/* --------------------------------------------------- one enquiry */
+
+.ww-enquiry-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 300px);
+  align-items: start;
+  gap: 18px;
+}
+
+.ww-answers { padding: 0; }
+
+.ww-answer {
+  display: grid;
+  grid-template-columns: minmax(130px, .34fr) 1fr;
+  gap: 16px;
+  padding: 13px 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ww-answer:last-child { border-bottom: 0; }
+
+.ww-answer-label {
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding-top: 2px;
+}
+
+.ww-answer-value {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.ww-side .ww-form-actions { margin-top: 6px; }
+
+/* ------------------------------------------------------------- reply */
+
+.ww-reply textarea { margin: 10px 0; }
+
+.ww-reply-preview {
+  margin: 14px 0 0;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.ww-reply-preview.is-signoff { margin: 2px 0 0; }
+
+.ww-channels {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 18px 0 0;
+  padding: 15px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.ww-channels .ww-note { margin: 0; padding-left: 24px; }
+
+/* ------------------------------------------------------------ history */
+
+.ww-thread-list {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ww-thread-item {
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+
+.ww-thread-item:first-child { border-top: 0; padding-top: 4px; }
+
+.ww-thread-head {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--muted);
+}
+
+.ww-thread-head strong {
+  font-weight: 500;
+  color: var(--espresso);
+}
+
+.ww-thread-state {
+  margin: 4px 0 0;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ww-thread-state.is-ok { color: var(--ok); }
+.ww-thread-state.is-bad { color: var(--bad); }
+
+.ww-thread-body {
+  margin: 9px 0 0;
+  padding: 12px 14px;
+  background: var(--cream-light);
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.65;
+  color: var(--espresso);
+  max-height: 200px;
+  overflow: auto;
+}
+
+/* ---------------------------------------------------------------- seo */
+
+.ww-seo-page { margin-bottom: 14px; }
+.ww-seo-page .ww-note code { font-size: 11px; }
+
+.ww-checks {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ww-checks li {
+  padding: 11px 0 11px 20px;
+  border-top: 1px solid var(--line);
+  position: relative;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.ww-checks li:first-child { border-top: 0; }
+
+.ww-checks li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 17px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: 1px solid var(--muted);
+}
+
+.ww-checks li.is-ok::before { background: var(--ok); border-color: var(--ok); }
+.ww-checks li.is-bad::before { background: var(--bad); border-color: var(--bad); }
+.ww-checks li.is-open::before { background: var(--beige); border-color: var(--beige); }
+
+.ww-checks strong {
+  display: block;
+  font-weight: 500;
+  color: var(--espresso);
+}
+
+.ww-checks span {
+  display: block;
+  margin-top: 3px;
+  max-width: 74ch;
+  color: var(--muted);
+}
+
+/* ------------------------------------------------------------ smaller */
+
+@media (max-width: 900px) {
+  .ww-enquiry-grid { grid-template-columns: 1fr; }
+  .ww-inbox-row { grid-template-columns: 1fr auto; row-gap: 8px; }
+  .ww-ref { grid-column: 1 / -1; }
+  .ww-when { grid-column: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ww .ww-btn { transition: none; }
+}
+
+/* INU Display is an uppercase face drawn at one weight. */
+.ww .ww-title,
+.ww-row-name,
+.ww-panel-stat strong,
+.ww-item-name { font-weight: 600; text-transform: uppercase; letter-spacing: .01em; }
+.ww .ww-title { font-size: 32px; }

@@ -1,0 +1,26 @@
+/* YouTube preview inside a card, and the player. See video.js. */
+.folio-card-art,.work-image{container-type:size}
+/* Drawn about 40% larger than the card and centred, so YouTube's own title bar and logo fall outside it. */
+.yt-preview{position:absolute;left:50%;top:50%;width:max(140cqw,249cqh);height:max(78.75cqw,140cqh);transform:translate(-50%,-50%);border:0;opacity:0;pointer-events:none;transition:opacity .45s ease;background:#000}
+.yt-preview.is-live{opacity:1}
+/* Sits under the cards' own dark gradient, so the caption stays readable. */
+.folio-card-art .yt-preview{z-index:0}
+.yt-badge{position:absolute;left:12px;top:12px;z-index:3;display:inline-flex;align-items:center;gap:6px;padding:5px 10px 5px 8px;border-radius:20px;background:#070706b8;backdrop-filter:blur(6px);color:#f3f1eb;font-size:9px;letter-spacing:.16em;text-transform:uppercase;line-height:1;pointer-events:none;transition:opacity .35s,transform .35s}
+.yt-badge svg{color:var(--orange,#ff790a)}
+.is-previewing .yt-badge{opacity:0;transform:translateY(-4px)}
+html.yt-open{overflow:hidden}
+dialog.yt-player{margin:auto;padding:0;border:0;background:transparent;color:#f3f1eb;width:min(1120px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);overflow:visible}
+dialog.yt-player::backdrop{background:#040403ea;backdrop-filter:blur(8px)}
+dialog.yt-player[open]{animation:yt-in .45s cubic-bezier(.22,1,.36,1)}
+@keyframes yt-in{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+.yt-player__bar{display:flex;align-items:center;gap:22px;padding:0 0 14px}
+.yt-player__title{flex:1;min-width:0;margin:0;font-family:INUDisplay,Archivo,sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.03em;font-size:clamp(16px,1.6vw,22px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.yt-player__watch{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#d7d3c8;border-bottom:1px solid #ff790a80;padding:4px 0;white-space:nowrap;transition:color .3s,border-color .3s}
+.yt-player__watch:hover{color:#ff790a;border-color:#ff790a}
+.yt-player__watch span{color:#ff790a}
+.yt-player__close{width:36px;height:36px;display:grid;place-items:center;border:1px solid #ffffff2b;border-radius:50%;background:none;color:inherit;transition:border-color .3s,color .3s,transform .4s cubic-bezier(.22,1,.36,1)}
+.yt-player__close:hover{border-color:#ff790a;color:#ff790a;transform:rotate(90deg)}
+.yt-player__stage{aspect-ratio:16/9;max-height:calc(100dvh - 96px);margin:0 auto;background:#000;box-shadow:0 0 0 1px #ffffff14,0 30px 90px #000a}
+.yt-player__stage iframe{display:block;width:100%;height:100%;border:0}
+@media (max-width:700px){.yt-player__watch{display:none}.yt-badge{left:8px;top:8px}}
+@media (prefers-reduced-motion:reduce){.yt-preview{display:none}dialog.yt-player[open]{animation:none}}

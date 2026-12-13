@@ -1,0 +1,351 @@
+/* The page editor.
+
+   A page is a list of the things on it, in the order it reads. One row is one
+   thing and carries one control - a pencil. Everything else lives inside the
+   panel that pencil opens, because a row wearing a font picker and a colour box
+   for a heading nobody is editing is exactly the clutter this was built to
+   avoid.
+
+   Loaded only on the page screen; the rest of the workspace never needs it. */
+
+.ww-content-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 34px 0 0;
+}
+
+.ww-content-head .ww-history { margin: 0; }
+.ww-content-count { margin: 6px 0 0; color: var(--gilt); }
+
+.ww-edit-section { margin: 26px 0 0; }
+
+.ww-edit-section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0 0 8px;
+  font-family: INUDisplay, Archivo, sans-serif;
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--espresso);
+}
+
+.ww-edit-section-title span {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--beige);
+}
+
+.ww-edit-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.ww-edit-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px 12px 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ww-edit-row:last-child { border-bottom: 0; }
+.ww-edit-row:hover { background: var(--cream-light); }
+
+/* Changed, and removed, are marked in the margin rather than by recolouring the
+   whole row - the copy stays the thing you read. */
+.ww-edit-row.is-edited { box-shadow: inset 2px 0 0 0 var(--gilt); }
+.ww-edit-row.is-off { opacity: .55; }
+
+.ww-edit-kind {
+  flex: 0 0 auto;
+  display: inline-flex;
+  color: var(--beige);
+}
+
+.ww-edit-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ww-edit-text {
+  flex: 1 1 22ch;
+  min-width: 0;
+  overflow: hidden;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.5;
+  color: var(--espresso);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ww-edit-label {
+  flex: 0 0 auto;
+  font-size: 10px;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ww-edit-meta {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: var(--gilt);
+}
+
+.ww-tag-edited { border-color: var(--gilt); color: var(--gilt); }
+
+.ww-edit-thumb {
+  flex: 0 0 auto;
+  width: 52px;
+  height: 36px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--cream);
+  display: grid;
+  place-items: center;
+}
+
+.ww-edit-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.ww-edit-thumb-empty {
+  font-size: 8px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: center;
+  padding: 0 3px;
+}
+
+.ww-edit-pen {
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  transition: color .15s ease, border-color .15s ease, background .15s ease;
+}
+
+.ww-edit-pen:hover,
+.ww-edit-pen:focus-visible {
+  color: var(--brown);
+  border-color: var(--line);
+  background: var(--paper);
+  outline: none;
+}
+
+/* -------------------------------------------------------------- the panel */
+
+.ww-editor {
+  margin: -1px 0 0;
+  padding: 20px 22px 18px;
+  border: 1px solid var(--brown);
+  background: var(--cream-light);
+}
+
+.ww-editor-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 14px;
+}
+
+.ww-editor-title {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brown);
+}
+
+.ww-editor-close {
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 20px;
+  line-height: 1;
+  padding: 0 2px;
+  cursor: pointer;
+}
+
+.ww-editor-close:hover { color: var(--brown); }
+
+.ww-editor-part { margin: 0 0 16px; }
+.ww-editor-part[hidden] { display: none; }
+
+.ww-editor-label {
+  display: block;
+  margin: 0 0 6px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ww-editor-part textarea,
+.ww-editor-part input[type="text"] { max-width: 100%; }
+.ww-editor-row { margin: 12px 0; }
+
+/* ------------------------------------------------------------------ chips */
+
+.ww-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.ww-chip {
+  padding: 6px 13px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--paper);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: border-color .15s ease, color .15s ease;
+}
+
+.ww-chip:hover { border-color: var(--beige); color: var(--espresso); }
+
+.ww-chip.is-on {
+  border-color: var(--brown);
+  color: var(--brown);
+  box-shadow: inset 0 -2px 0 0 var(--brown);
+}
+
+/* ----------------------------------------------------------------- colour */
+
+.ww-colour { display: flex; align-items: center; gap: 9px; }
+.ww-colour input { max-width: 150px; font-family: ui-monospace, Consolas, monospace; }
+
+.ww-colour-dot {
+  flex: 0 0 auto;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+
+/* An empty box should read as "nothing chosen", not as a white colour. */
+.ww-colour-dot.is-empty {
+  background-image:
+    linear-gradient(45deg, var(--line) 25%, transparent 25%, transparent 75%, var(--line) 75%),
+    linear-gradient(45deg, var(--line) 25%, transparent 25%, transparent 75%, var(--line) 75%);
+  background-size: 8px 8px;
+  background-position: 0 0, 4px 4px;
+}
+
+.ww-swatches { display: flex; gap: 6px; margin: 9px 0 0; }
+
+.ww-swatch {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.ww-swatch:hover { border-color: var(--brown); }
+
+/* ------------------------------------------------------------------- crop */
+
+.ww-crop { position: relative; max-width: 420px; }
+
+.ww-crop-stage {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--line);
+  background: var(--cream-deep);
+  display: grid;
+  place-items: center;
+  cursor: grab;
+  touch-action: none;
+}
+
+.ww-crop-stage.is-dragging { cursor: grabbing; }
+
+.ww-crop-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.ww-crop-empty {
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--muted);
+}
+
+.ww-crop-zoom {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.ww-crop-zoom button {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: rgba(255, 253, 247, .92);
+  color: var(--espresso);
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.ww-crop-zoom button:hover { border-color: var(--brown); color: var(--brown); }
+
+.ww-crop-hint { margin: 7px 0 0; }
+
+/* ------------------------------------------------------------------- foot */
+
+.ww-editor-foot {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin: 18px 0 0;
+  padding: 15px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+/* Removing is reversible, so it is a word like the others rather than a red
+   button implying something is about to be destroyed. */
+.ww-editor-remove { margin-left: auto; }
+
+.ww-editor [data-ww-editor-note] { margin: 9px 0 0; min-height: 1.4em; }
+.ww-editor [data-ww-editor-note].is-bad { color: var(--bad); }
+
+@media (max-width: 782px) {
+  .ww-edit-text { flex-basis: 100%; }
+  .ww-editor-remove { margin-left: 0; }
+}

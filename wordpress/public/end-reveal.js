@@ -1,0 +1,1 @@
+(()=>{"use strict";const e=document.querySelector(".end-reveal");if(!e||!("IntersectionObserver"in window))return;const t=document.documentElement;new IntersectionObserver(([e])=>{t.classList.toggle("curtain-up",e.intersectionRatio>.34)},{threshold:[0,.34,.36,1]}).observe(e)})();
