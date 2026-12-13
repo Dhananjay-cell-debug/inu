@@ -54,11 +54,20 @@
      }
     ],
     "work": [
-     "social",
-     "performance"
+     "social-media",
+     "performance-marketing"
     ],
     "home": true,
-    "homeArt": "digital"
+    "homeArt": "digital",
+    "folio": {
+     "short": "Digital Marketing",
+     "title": [
+      "Digital",
+      "Marketing"
+     ],
+     "description": "Social, performance, search and reputation working as one plan — chosen for your customer and measured against the number that matters.",
+     "meta": "SOCIAL · PERFORMANCE · SEO · ORM"
+    }
    },
    {
     "id": "design-creative",
@@ -84,11 +93,18 @@
       "line": "Packaging, brochures, outdoor and on-ground collateral, prepared properly for press."
      }
     ],
-    "work": [
-     "brand"
-    ],
+    "work": [],
     "home": true,
-    "homeArt": "design"
+    "homeArt": "design",
+    "folio": {
+     "short": "Design & Creative",
+     "title": [
+      "Design",
+      "& Creative"
+     ],
+     "description": "Logos, packaging, print and motion — the visual system that makes a business recognisable everywhere it lands.",
+     "meta": "IDENTITY · PACKAGING · PRINT · MOTION"
+    }
    },
    {
     "id": "video-production",
@@ -114,11 +130,18 @@
       "line": "A steady stream of vertical content, shot in batches and edited for the feed."
      }
     ],
-    "work": [
-     "film"
-    ],
+    "work": [],
     "home": true,
-    "homeArt": "production"
+    "homeArt": "production",
+    "folio": {
+     "short": "Video & VFX",
+     "title": [
+      "Video Production",
+      "& VFX"
+     ],
+     "description": "Movie and song promotions, production and post — including VFX and CGI finished in house.",
+     "meta": "PROMOTIONS · PRODUCTION · VFX · CGI"
+    }
    },
    {
     "id": "performance-marketing",
@@ -144,10 +167,17 @@
       "line": "Pages and journeys tested and refined, so more of the traffic you pay for converts."
      }
     ],
-    "work": [
-     "performance"
-    ],
-    "home": false
+    "work": [],
+    "home": false,
+    "folio": {
+     "short": "Performance",
+     "title": [
+      "Performance",
+      "Marketing"
+     ],
+     "description": "Google, Meta and LinkedIn campaigns planned around a number — leads, sales and a return on ad spend worth reporting.",
+     "meta": "GOOGLE · META · LINKEDIN · LEAD GEN"
+    }
    },
    {
     "id": "social-media",
@@ -173,10 +203,17 @@
       "line": "Creators matched to the brief, briefed properly and tracked to results."
      }
     ],
-    "work": [
-     "social"
-    ],
-    "home": false
+    "work": [],
+    "home": false,
+    "folio": {
+     "short": "Social Media",
+     "title": [
+      "Social Media",
+      "Management"
+     ],
+     "description": "Strategy before posting: audit, audience, calendar, ORM and the content that keeps a brand in front of people every week.",
+     "meta": "STRATEGY · CONTENT · ORM · COMMUNITY"
+    }
    },
    {
     "id": "pr-branding",
@@ -202,11 +239,18 @@
       "line": "Buzz before, coverage during and content after every event."
      }
     ],
-    "work": [
-     "pr"
-    ],
+    "work": [],
     "home": true,
-    "homeArt": "pr"
+    "homeArt": "pr",
+    "folio": {
+     "short": "PR & Branding",
+     "title": [
+      "PR &",
+      "Branding"
+     ],
+     "description": "Press releases, media outreach and a pan-India creator network — coverage that puts the work in front of the right rooms.",
+     "meta": "ePR · MEDIA OUTREACH · INFLUENCERS"
+    }
    },
    {
     "id": "web-tech",
@@ -232,11 +276,18 @@
       "line": "Updates, backups, security and small changes, handled without the wait."
      }
     ],
-    "work": [
-     "web"
-    ],
+    "work": [],
     "home": true,
-    "homeArt": "web"
+    "homeArt": "web",
+    "folio": {
+     "short": "Web & Tech",
+     "title": [
+      "Web &",
+      "Tech Solutions"
+     ],
+     "description": "From a single landing page to a complex multi-page build — designed to look sharp and built to convert.",
+     "meta": "WEB DESIGN · ECOMMERCE · SEO · A+ CONTENT"
+    }
    },
    {
     "id": "strategy-consulting",
@@ -263,11 +314,20 @@
      }
     ],
     "work": [
-     "brand",
-     "performance"
+     "design-creative",
+     "performance-marketing"
     ],
     "home": true,
-    "homeArt": "strategy"
+    "homeArt": "strategy",
+    "folio": {
+     "short": "Strategy",
+     "title": [
+      "Strategy",
+      "& Consulting"
+     ],
+     "description": "The thinking that comes before the work — brand and content strategy, market research and a 360° plan for the campaign.",
+     "meta": "BRAND · CONTENT · RESEARCH · CAMPAIGN PLANNING"
+    }
    }
   ]
  },

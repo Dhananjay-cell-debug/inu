@@ -8,7 +8,7 @@ const data = JSON.parse(fs.readFileSync(path.join(src, 'content.json'), 'utf8'))
    the one portfolio list (build/catalog.js) - the lists the client edits. */
 const catalog = require('./catalog');
 const lists = catalog.resolve({homeHashed:false});
-data.services.items = lists.services.filter(s=>s.home).map(s=>({id:s.id,title:s.title,tagline:s.tagline,offerings:s.offerings.map(o=>o.name),href:'/services/'+s.id}));
+data.services.items = catalog.servicesJson(lists.services.filter(s=>s.home));
 data.portfolio.items = catalog.homeWorkItems(lists.projects).map(p=>({title:p.title,category:catalog.firstPart(p.category),art:p.homeImage.src}));
 const assets = JSON.parse(fs.readFileSync(path.join(src, 'assets.json'), 'utf8'));
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -40,7 +40,8 @@ const render={
     const pick=v?(v[1]||v[0]):null;
     const src=pick?pick.src:'home-assets/'+c.image;
     const set=v?` srcset="${v.map(x=>`${x.src} ${x.width}w`).join(', ')}" sizes="(max-width:700px) 110px, 130px"`:'';
-    return `<span class="client-logo"><img src="${src}"${set} alt="${escape(c.name)}" loading="lazy" decoding="async"></span>`;}).join('');
+    const size=pick||c;
+    return `<span class="client-logo"><img src="${src}"${set} width="${size.width}" height="${size.height}" alt="${escape(c.name)}" loading="lazy" decoding="async"></span>`;}).join('');
     return one+one;})(),
   clientMore:escape(data.clients.more),
   serviceEyebrow:escape(data.services.eyebrow),serviceHeading:heading(data.services.heading),serviceDescription:escape(data.services.description),serviceButton:escape(data.services.button),

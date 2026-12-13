@@ -168,7 +168,7 @@
   }
   function paintSound(on){
     soundButton.setAttribute('aria-pressed',String(on));
-    soundButton.setAttribute('aria-label',on?'Mute cinematic soundtrack':'Enable cinematic soundtrack');
+    soundButton.setAttribute('aria-label',on?'Sound on: mute the cinematic soundtrack':'Sound off: play the cinematic soundtrack');
     soundLabel.textContent=on?'Sound on':'Sound off';
   }
   function fadeVolume(target,complete){clearInterval(volumeTimer);const start=soundtrack.volume,started=performance.now();volumeTimer=setInterval(()=>{const t=clamp((performance.now()-started)/650,0,1);soundtrack.volume=start+(target-start)*t;if(t===1){clearInterval(volumeTimer);complete?.();}},35);}

@@ -15,7 +15,7 @@ const shared=JSON.parse(html.match(/<script type="application\/json" id="site-co
 const navigation=[{label:'Home',href:'/'},{label:'About',href:'/about'},{label:'Services',href:'/services'},{label:'Portfolio',href:'/portfolio'}];
 const data={...shared,services:page.services,navigation,page:'services'};
 const catalog=require('./catalog'),lists=catalog.resolve();
-data.services={...page.services,items:lists.services.map(s=>({id:s.id,title:s.title,tagline:s.tagline,offerings:s.offerings.map(o=>o.name),href:'/services/'+s.id}))};
+data.services={...page.services,items:catalog.servicesJson(lists.services)};
 const p=page;
 const fields={
  heroRoom:image('hero-room','','100vw',true),heroPerson:image('hero-person','hero-person','(max-width:700px) 53vw, 30vw',true),heroDesk:image('hero-desk','','(max-width:700px) 72vw, 43vw'),heroChair:image('chair','','(max-width:700px) 50vw, 31vw'),heroPlant:image('plant','','(max-width:700px) 29vw, 18vw'),heroLamp:image('lamp','','10vw'),

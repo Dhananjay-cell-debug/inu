@@ -36,95 +36,8 @@
    "Work made for"
   ],
   "accent": "every screen.",
-  "description": "Six disciplines, one studio. Scroll through design, web and tech, film and VFX, performance, social and PR — and drag any row sideways to keep going."
+  "description": "One studio, every discipline under one roof. Scroll through the work by kind — design, video, marketing, web, PR and more — and drag any row sideways to keep going."
  },
- "chapters": [
-  {
-   "id": "brand",
-   "label": "Brand & Graphic Design",
-   "short": "Brand & Design",
-   "title": [
-    "Brand &",
-    "Graphic Design"
-   ],
-   "tags": [
-    "brand"
-   ],
-   "description": "Logos, packaging, print and motion — the visual system that makes a business recognisable everywhere it lands.",
-   "meta": "IDENTITY · PACKAGING · PRINT · MOTION"
-  },
-  {
-   "id": "web",
-   "label": "Web Design & Tech",
-   "short": "Web & Tech",
-   "title": [
-    "Web Design",
-    "& Tech"
-   ],
-   "tags": [
-    "web"
-   ],
-   "description": "From a single landing page to a complex multi-page build — designed to look sharp and built to convert.",
-   "meta": "WEB DESIGN · ECOMMERCE · SEO · A+ CONTENT"
-  },
-  {
-   "id": "film",
-   "label": "Film, Music & VFX",
-   "short": "Film & VFX",
-   "title": [
-    "Film, Music",
-    "& VFX"
-   ],
-   "tags": [
-    "film",
-    "vfx"
-   ],
-   "description": "Movie and song promotions, production and post — including VFX and CGI finished in house.",
-   "meta": "PROMOTIONS · PRODUCTION · VFX · CGI"
-  },
-  {
-   "id": "performance",
-   "label": "Performance & Digital Ads",
-   "short": "Performance",
-   "title": [
-    "Performance",
-    "& Digital Ads"
-   ],
-   "tags": [
-    "performance"
-   ],
-   "description": "Google, Meta and LinkedIn campaigns planned around a number — leads, sales and a return on ad spend worth reporting.",
-   "meta": "GOOGLE · META · LINKEDIN · LEAD GEN"
-  },
-  {
-   "id": "social",
-   "label": "Social Media & Content",
-   "short": "Social & Content",
-   "title": [
-    "Social Media",
-    "& Content"
-   ],
-   "tags": [
-    "social"
-   ],
-   "description": "Strategy before posting: audit, audience, calendar, ORM and the content that keeps a brand in front of people every week.",
-   "meta": "STRATEGY · CONTENT · ORM · COMMUNITY"
-  },
-  {
-   "id": "pr",
-   "label": "PR & Influencer",
-   "short": "PR & Influencer",
-   "title": [
-    "PR &",
-    "Influencer"
-   ],
-   "tags": [
-    "pr"
-   ],
-   "description": "Press releases, media outreach and a pan-India creator network — coverage that puts the work in front of the right rooms.",
-   "meta": "ePR · MEDIA OUTREACH · INFLUENCERS"
-  }
- ],
  "projects": [
   {
    "id": "zouq",
@@ -132,8 +45,9 @@
    "subtitle": "Masala brand",
    "category": "Brand identity · Packaging · Content",
    "tags": [
-    "brand"
-   ]
+    "design-creative"
+   ],
+   "video": ""
   },
   {
    "id": "aerobott",
@@ -141,11 +55,12 @@
    "subtitle": "Drone tech",
    "category": "Brand identity · Website · Content",
    "tags": [
-    "brand",
-    "web"
+    "design-creative",
+    "web-tech"
    ],
    "home": true,
-   "homeArt": "aerobott"
+   "homeArt": "aerobott",
+   "video": ""
   },
   {
    "id": "bliss",
@@ -153,9 +68,10 @@
    "subtitle": "",
    "category": "Brand strategy · Social media",
    "tags": [
-    "brand",
-    "social"
-   ]
+    "design-creative",
+    "social-media"
+   ],
+   "video": ""
   },
   {
    "id": "chemist-king",
@@ -163,9 +79,10 @@
    "subtitle": "Pharma retail",
    "category": "Branding · Store content · ORM",
    "tags": [
-    "brand",
-    "social"
-   ]
+    "design-creative",
+    "social-media"
+   ],
+   "video": ""
   },
   {
    "id": "hexagon",
@@ -173,9 +90,10 @@
    "subtitle": "UAE",
    "category": "Brand identity · Website",
    "tags": [
-    "brand",
-    "web"
-   ]
+    "design-creative",
+    "web-tech"
+   ],
+   "video": ""
   },
   {
    "id": "sonali-jain",
@@ -183,8 +101,9 @@
    "subtitle": "Fashion label",
    "category": "Shopify build · Ecommerce design",
    "tags": [
-    "web"
-   ]
+    "web-tech"
+   ],
+   "video": ""
   },
   {
    "id": "ditas",
@@ -192,8 +111,9 @@
    "subtitle": "Hospitality",
    "category": "Website · Menu content · Listings",
    "tags": [
-    "web"
-   ]
+    "web-tech"
+   ],
+   "video": ""
   },
   {
    "id": "rosa",
@@ -201,8 +121,9 @@
    "subtitle": "Real estate",
    "category": "Website · Project microsites",
    "tags": [
-    "web"
-   ]
+    "web-tech"
+   ],
+   "video": ""
   },
   {
    "id": "maarrich",
@@ -210,9 +131,10 @@
    "subtitle": "Movie",
    "category": "Digital promotion · Content · PR",
    "tags": [
-    "film",
-    "pr"
-   ]
+    "video-production",
+    "pr-branding"
+   ],
+   "video": ""
   },
   {
    "id": "lavaste",
@@ -220,9 +142,10 @@
    "subtitle": "Film",
    "category": "Campaign · Content · Social media",
    "tags": [
-    "film",
-    "social"
-   ]
+    "video-production",
+    "social-media"
+   ],
+   "video": ""
   },
   {
    "id": "martin",
@@ -230,11 +153,12 @@
    "subtitle": "Movie",
    "category": "Movie marketing · Trailer campaign",
    "tags": [
-    "film",
-    "pr"
+    "video-production",
+    "pr-branding"
    ],
    "home": true,
-   "homeArt": "martin"
+   "homeArt": "martin",
+   "video": ""
   },
   {
    "id": "jay",
@@ -242,9 +166,10 @@
    "subtitle": "Sunzara (Song)",
    "category": "Music promotion · Digital campaign",
    "tags": [
-    "film",
-    "performance"
-   ]
+    "video-production",
+    "performance-marketing"
+   ],
+   "video": ""
   },
   {
    "id": "vrindavan",
@@ -252,11 +177,12 @@
    "subtitle": "Song · Ganesh Acharya",
    "category": "Music campaign · PR · Creator push",
    "tags": [
-    "film",
-    "pr"
+    "video-production",
+    "pr-branding"
    ],
    "home": true,
-   "homeArt": "vrindavan"
+   "homeArt": "vrindavan",
+   "video": ""
   },
   {
    "id": "maa-thi",
@@ -264,11 +190,12 @@
    "subtitle": "Song",
    "category": "Song promotion · Reels · Seeding",
    "tags": [
-    "film",
-    "social"
+    "video-production",
+    "social-media"
    ],
    "home": true,
-   "homeArt": "maa"
+   "homeArt": "maa",
+   "video": ""
   },
   {
    "id": "online-247",
@@ -276,8 +203,9 @@
    "subtitle": "VFX work",
    "category": "VFX · CGI · Post production",
    "tags": [
-    "film"
-   ]
+    "video-production"
+   ],
+   "video": ""
   },
   {
    "id": "onyx",
@@ -285,8 +213,9 @@
    "subtitle": "CGI work",
    "category": "CGI · Product visualisation",
    "tags": [
-    "film"
-   ]
+    "video-production"
+   ],
+   "video": ""
   },
   {
    "id": "dom",
@@ -294,9 +223,10 @@
    "subtitle": "",
    "category": "Video production · Branding",
    "tags": [
-    "film",
-    "brand"
-   ]
+    "video-production",
+    "design-creative"
+   ],
+   "video": ""
   },
   {
    "id": "lodha",
@@ -304,10 +234,11 @@
    "subtitle": "Building a better life",
    "category": "Performance marketing · Digital ads",
    "tags": [
-    "performance"
+    "performance-marketing"
    ],
    "home": true,
-   "homeArt": "lodha"
+   "homeArt": "lodha",
+   "video": ""
   },
   {
    "id": "sunblond",
@@ -315,8 +246,9 @@
    "subtitle": "Channel partner, Lodha",
    "category": "Lead generation · Meta & Google ads",
    "tags": [
-    "performance"
-   ]
+    "performance-marketing"
+   ],
+   "video": ""
   },
   {
    "id": "home-mentors",
@@ -324,9 +256,10 @@
    "subtitle": "Channel partner, DLF",
    "category": "Performance marketing · Lead management",
    "tags": [
-    "performance",
-    "web"
-   ]
+    "performance-marketing",
+    "web-tech"
+   ],
+   "video": ""
   },
   {
    "id": "hdfc-sky",
@@ -334,8 +267,9 @@
    "subtitle": "Investing app",
    "category": "Digital ads · Acquisition campaigns",
    "tags": [
-    "performance"
-   ]
+    "performance-marketing"
+   ],
+   "video": ""
   },
   {
    "id": "capswise",
@@ -343,8 +277,9 @@
    "subtitle": "",
    "category": "Lead generation · Landing pages",
    "tags": [
-    "performance"
-   ]
+    "performance-marketing"
+   ],
+   "video": ""
   },
   {
    "id": "mini",
@@ -352,8 +287,9 @@
    "subtitle": "Profile management (Mansi Bangla)",
    "category": "Social media · Digital strategy",
    "tags": [
-    "social"
-   ]
+    "social-media"
+   ],
+   "video": ""
   },
   {
    "id": "shaz",
@@ -361,8 +297,9 @@
    "subtitle": "Automotive",
    "category": "Social media · Reels · Community",
    "tags": [
-    "social"
-   ]
+    "social-media"
+   ],
+   "video": ""
   },
   {
    "id": "manerva",
@@ -370,9 +307,10 @@
    "subtitle": "Tampa, Florida",
    "category": "Event promotion · Social · Influencers",
    "tags": [
-    "social",
-    "pr"
-   ]
+    "social-media",
+    "pr-branding"
+   ],
+   "video": ""
   },
   {
    "id": "khoonta",
@@ -380,8 +318,9 @@
    "subtitle": "Film PR campaign",
    "category": "PR strategy · Press outreach · Social",
    "tags": [
-    "pr"
-   ]
+    "pr-branding"
+   ],
+   "video": ""
   },
   {
    "id": "namish-taneja",
@@ -389,8 +328,9 @@
    "subtitle": "",
    "category": "ePR · Media outreach · Interviews",
    "tags": [
-    "pr"
-   ]
+    "pr-branding"
+   ],
+   "video": ""
   }
  ],
  "story": {

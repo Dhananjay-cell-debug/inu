@@ -68,6 +68,8 @@
    {
     "name": "Aerobott",
     "image": "logo-aerobott.webp",
+    "width": 52,
+    "height": 38,
     "key": "logo-aerobott"
    },
    {
@@ -78,6 +80,8 @@
    {
     "name": "Bombay Music Co.",
     "image": "logo-bombay.webp",
+    "width": 60,
+    "height": 28,
     "key": "logo-bombay"
    },
    {
@@ -88,6 +92,8 @@
    {
     "name": "Martin",
     "image": "logo-martin.webp",
+    "width": 63,
+    "height": 27,
     "key": "logo-martin"
    }
   ]

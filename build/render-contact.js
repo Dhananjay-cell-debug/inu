@@ -44,8 +44,11 @@ html=html.replace('</defs>',`<symbol id="icon-pin" viewBox="0 0 24 24"><path d="
 const runtime={navigation:[...shared.navigation,{...shared.talk,current:true}],message:{sending:'Sending…',success:'Thanks — your message is on its way. We’ll be in touch.',failure:'Your message couldn’t be sent. Email us directly at'},music:shared.music,endpoint:'/api/contact',fallbackEmail:contact.email,deliveryMode:data.deliveryMode};
 html=html.replace(/<script type="application\/json" id="site-content">[\s\S]*?<\/script>/,`<script type="application/json" id="page-content">${JSON.stringify(runtime).replace(/</g,'\\u003c')}</script>`);
 html=html.replace(/home\.js\?v=[a-f0-9]+/,'talk.js').replace(/media\/burn-entry.webm\?v=[a-f0-9]+/,'media/burn-talk.webm');
+const mediaRevision=html.match(/media\/score\.mp3\?v=([a-f0-9]+)/)[1];
+html=html.replace('media/burn-talk.webm',`media/burn-talk.webm?v=${mediaRevision}`);
 const css=fs.readFileSync(path.join(src,'contact.css'),'utf8');
-const js=fs.readFileSync(path.join(src,'experience.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'src/home/atmosphere.js'),'utf8')+'\n'+fs.readFileSync(path.join(src,'contact.js'),'utf8');
+let js=fs.readFileSync(path.join(src,'experience.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'src/home/atmosphere.js'),'utf8')+'\n'+fs.readFileSync(path.join(src,'contact.js'),'utf8');
+js=js.replace('media/burn-talk-sound.mp3',`media/burn-talk-sound.mp3?v=${mediaRevision}`);
 const revision=crypto.createHash('sha256').update(html+css+js).digest('hex').slice(0,10);
 html=html.replace('</head>','<link rel="stylesheet" href="vendor/maplibre-gl.css"></head>');
 html=html.replace('talk.js"',`talk.js?v=${revision}"`).replace('</head>',`<link rel="stylesheet" href="contact.css?v=${revision}"></head>`);

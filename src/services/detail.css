@@ -73,7 +73,7 @@
 .sd-next-link:hover .sd-next-art,.sd-next-link:focus-visible .sd-next-art{clip-path:inset(0 0 0 0)}
 .sd-next-link:hover .sd-next-arrow{transform:translateX(8px)}
 .sd-all{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px}
-.sd-all a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#8f8c86;text-decoration:none;transition:color .3s}
+.sd-all a{display:inline-flex;align-items:center;min-height:24px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#8f8c86;text-decoration:none;transition:color .3s}
 .sd-all a:hover{color:#f3f1eb}.sd-all a[aria-current]{color:var(--orange)}
 
 @media(max-width:1100px) and (min-width:701px){
@@ -112,4 +112,59 @@
  .sd-next-art{display:none}
  .sd-next-link strong{font-size:clamp(34px,10.5vw,48px)}
  .sd-all{gap:10px 20px}
+}
+
+/* Search content (src/services/guide.json). The keyword line sits inside the
+   H1 as a quiet kicker above the title; the lede sits under "The service". */
+.sd-hero h1 .sd-kicker{display:block;font-family:Archivo,sans-serif;font-size:clamp(10px,.82vw,12px);line-height:1.6;font-weight:500;letter-spacing:.3em;color:#c9c7c0;margin-bottom:clamp(10px,1vw,16px);text-wrap:wrap}
+.sd-intro-side{grid-column:1/4}
+.sd-intro-side .eyebrow{color:var(--orange);padding-top:.7em}
+.sd-lede{margin-top:clamp(16px,1.4vw,22px);max-width:34ch;font-size:13px;line-height:1.75;color:#8f8c86}
+
+/* The detail: how it runs, who it is for, the questions clients ask. */
+.sd-guide{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2vw,32px);padding:clamp(56px,6vw,104px) var(--page) clamp(64px,7vw,120px);border-top:1px solid #16140f}
+.sd-guide-head{grid-column:1/4;align-self:start;position:sticky;top:120px}
+.sd-guide-head .eyebrow{color:var(--orange)}
+.sd-guide h2{font-family:INUDisplay,Impact,sans-serif;font-weight:600;font-size:clamp(40px,4vw,68px);line-height:.92;text-transform:uppercase;letter-spacing:-.01em}
+.sd-guide h2 em{font-family:INUBrush,cursive;font-style:normal;font-weight:400;text-transform:none;color:var(--orange);display:inline-block;transform:rotate(-5deg);font-size:1.1em;margin-left:.04em}
+.sd-guide-body{grid-column:4/13;display:grid;gap:clamp(44px,4.6vw,76px)}
+.sd-guide h3{font-size:11px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:#8f8c86;margin-bottom:clamp(16px,1.6vw,24px)}
+.sd-guide-cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,4vw,64px)}
+.sd-steps ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.sd-steps li{display:grid;grid-template-columns:clamp(40px,4vw,60px) minmax(0,1fr);gap:clamp(12px,1.4vw,20px);padding:clamp(16px,1.6vw,22px) 0;border-bottom:1px solid var(--line)}
+.sd-steps b{font-family:INUDisplay,Impact,sans-serif;font-size:clamp(26px,2.2vw,36px);line-height:.9;font-weight:600;color:transparent;-webkit-text-stroke:1px #ff6a1399}
+.sd-steps strong{display:block;font-size:clamp(15px,1.25vw,19px);font-weight:500;text-transform:uppercase;letter-spacing:.02em;margin-bottom:6px}
+.sd-steps span{font-size:clamp(13px,1vw,15px);line-height:1.62;color:var(--muted)}
+.sd-for ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.sd-for li{position:relative;padding:clamp(14px,1.4vw,19px) 0 clamp(14px,1.4vw,19px) 26px;border-bottom:1px solid var(--line);font-size:clamp(14px,1.1vw,16.5px);line-height:1.5;color:#e2dfd8}
+.sd-for li:before{content:'';position:absolute;left:0;top:calc(clamp(14px,1.4vw,19px) + .72em);width:12px;height:1px;background:var(--orange)}
+.sd-faq{border-top:1px solid var(--line)}
+.sd-faq h3{margin:clamp(-1px,0px,0px) 0 0;padding-top:clamp(18px,1.8vw,26px)}
+.sd-q{border-bottom:1px solid var(--line)}
+.sd-q summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 28px;gap:20px;align-items:center;padding:clamp(18px,1.8vw,26px) 0;font-size:clamp(16px,1.42vw,22px);font-weight:400;line-height:1.35;color:#ebe8e1;transition:color .3s}
+.sd-q summary::-webkit-details-marker{display:none}
+.sd-q summary:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+.sd-q summary i{font-style:normal;font-size:26px;font-weight:300;color:var(--orange);text-align:center;transition:transform .35s var(--ease)}
+.sd-q[open] summary i{transform:rotate(45deg)}
+.sd-q summary:hover{color:#fff}
+.sd-q p{max-width:68ch;padding:0 48px clamp(20px,2vw,28px) 0;font-size:clamp(14px,1.08vw,16px);line-height:1.8;color:var(--muted)}
+.sd-related{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.sd-related>span{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#8f8c86;margin-right:8px}
+.sd-related a{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border:1px solid #3a3530;border-radius:40px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#e2dfd8;text-decoration:none;transition:border-color .3s,color .3s}
+.sd-related a i{font-style:normal;color:var(--orange);transition:transform .35s var(--ease)}
+.sd-related a:hover{border-color:var(--orange);color:#fff}.sd-related a:hover i{transform:translateX(4px)}
+@media(max-width:1100px) and (min-width:701px){
+ .sd-intro-side{grid-column:1/-1;margin-bottom:18px}
+ .sd-guide-head{grid-column:1/-1;position:static;margin-bottom:32px}.sd-guide-body{grid-column:1/-1}
+}
+@media(max-width:700px){
+ .sd-intro-side{margin-bottom:14px}
+ .sd-lede{max-width:none}
+ .sd-guide{display:block;padding:48px 20px 56px}
+ .sd-guide-head{position:static;margin-bottom:28px}
+ .sd-guide h2{font-size:42px}
+ .sd-guide-cols{grid-template-columns:1fr;gap:36px}
+ .sd-guide-body{gap:40px}
+ .sd-q summary{font-size:16px;gap:14px}
+ .sd-q p{padding-right:0;font-size:14px}
 }

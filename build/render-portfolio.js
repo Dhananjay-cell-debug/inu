@@ -13,8 +13,8 @@ const image=(key,cls='',sizes='100vw',priority=false,alt='')=>{
 let html=fs.readFileSync(path.join(root,'dist/index.html'),'utf8');
 const shared=JSON.parse(html.match(/<script type="application\/json" id="site-content">([\s\S]*?)<\/script>/)[1]);
 const navigation=[{label:'Home',href:'/'},{label:'About',href:'/about'},{label:'Services',href:'/services'},{label:'Portfolio',href:'/portfolio'}];
-const catalog=require('./catalog'),lists=catalog.resolve(),folio=catalog.folio(lists.projects,lists.chapters,lists.brands,shared.talk.href);
-const data={...shared,page:'portfolio',navigation,portfolio:{eyebrow:'Our work',items:lists.projects.map(({image,homeImage,homeArt,home,...s})=>({...s,art:image.src}))}};
+const catalog=require('./catalog'),lists=catalog.resolve(),folio=catalog.folio(lists.projects,lists.services,lists.brands,shared.talk.href);
+const data={...shared,page:'portfolio',navigation,portfolio:{eyebrow:'Our work',items:catalog.folioJson(lists.projects)}};
 const fields={
  heroRoom:image('hero-room','layer-image','100vw',true),workstation:image('workstation','layer-image','(max-width:700px) 106vw, 76vw',true),director:image('director','hero-person layer-image','(max-width:700px) 64vw, 39vw',true),
  heroEyebrow:esc(p.hero.eyebrow),heroHeading:p.hero.heading.map(s=>`<span>${esc(s)}</span>`).join(''),heroAccent:esc(p.hero.accent),heroDescription:esc(p.hero.description),heroWall:lines(p.hero.wallWords),heroPrinciples:lines(p.hero.principles),chairNote:lines(p.hero.chairWords),
@@ -43,4 +43,4 @@ html=html.replace(/media\/(burn-portfolio(?:-sound)?\.(?:mp3|webm))/g,`media/$1?
 const revision=crypto.createHash('sha256').update(html+css+script).digest('hex').slice(0,10);
 html=html.replace('</head>',`<link rel="stylesheet" href="portfolio.css?v=${revision}"><script src="portfolio.js?v=${revision}" defer></script></head>`);
 for(const dir of ['dist','site']){const dest=path.join(root,dir);fs.writeFileSync(path.join(dest,'portfolio.html'),html);fs.writeFileSync(path.join(dest,'portfolio.css'),css);fs.writeFileSync(path.join(dest,'portfolio.js'),script);fs.mkdirSync(path.join(dest,'portfolio-assets'),{recursive:true});for(const [name,hashed] of fingerprints)fs.copyFileSync(path.join(src,'assets',name),path.join(dest,'portfolio-assets',hashed));}
-console.log(`Built portfolio: ${p.projects.length} editable projects across ${p.chapters.length} scroll chapters, 12 client logos. Revision ${revision}.`);
+console.log(`Built portfolio: ${p.projects.length} editable projects across ${folio.count} scroll chapters, 12 client logos. Revision ${revision}.`);
