@@ -1,0 +1,353 @@
+{
+ "graphic-design": {
+  "clip": "site-media/01-graphic-design.mp4",
+  "image": [
+   {
+    "src": "site-assets/host-graphic-design-480.webp",
+    "width": 480,
+    "height": 270
+   },
+   {
+    "src": "site-assets/host-graphic-design-960.webp",
+    "width": 960,
+    "height": 540
+   }
+  ],
+  "episode": "site-media/episode-graphic-design.mp4"
+ },
+ "production-vfx": {
+  "clip": "site-media/02-production-vfx.mp4",
+  "image": [
+   {
+    "src": "site-assets/host-production-vfx-480.webp",
+    "width": 480,
+    "height": 270
+   },
+   {
+    "src": "site-assets/host-production-vfx-960.webp",
+    "width": 960,
+    "height": 540
+   }
+  ],
+  "episode": "site-media/episode-production-vfx.mp4"
+ },
+ "website-development": {
+  "clip": "site-media/03-website-development.mp4",
+  "image": [
+   {
+    "src": "site-assets/host-website-development-480.webp",
+    "width": 480,
+    "height": 853
+   }
+  ],
+  "episode": "site-media/episode-website-development.mp4"
+ },
+ "digital-marketing": {
+  "clip": "site-media/04-digital-marketing.mp4",
+  "image": [
+   {
+    "src": "site-assets/host-digital-marketing-480.webp",
+    "width": 480,
+    "height": 853
+   }
+  ],
+  "episode": "site-media/episode-digital-marketing.mp4"
+ },
+ "performance-marketing": {
+  "clip": "site-media/05-performance-marketing.mp4",
+  "image": [
+   {
+    "src": "site-assets/host-performance-marketing-480.webp",
+    "width": 480,
+    "height": 270
+   },
+   {
+    "src": "site-assets/host-performance-marketing-960.webp",
+    "width": 960,
+    "height": 540
+   }
+  ],
+  "episode": "site-media/episode-performance-marketing.mp4"
+ },
+ "pr-media": {
+  "clip": "site-media/06-pr-media.mp4",
+  "image": [
+   {
+    "src": "site-assets/host-pr-media-480.webp",
+    "width": 480,
+    "height": 853
+   }
+  ],
+  "episode": "site-media/episode-pr-media.mp4"
+ },
+ "influencer-marketing": {
+  "clip": "site-media/07-influencer-marketing.mp4",
+  "image": [
+   {
+    "src": "site-assets/host-influencer-marketing-480.webp",
+    "width": 480,
+    "height": 853
+   }
+  ],
+  "episode": "site-media/episode-influencer-marketing.mp4"
+ },
+ "promotion-branding": {
+  "clip": "site-media/08-promotion-branding.mp4",
+  "image": [
+   {
+    "src": "site-assets/host-promotion-branding-480.webp",
+    "width": 480,
+    "height": 270
+   },
+   {
+    "src": "site-assets/host-promotion-branding-960.webp",
+    "width": 960,
+    "height": 540
+   }
+  ],
+  "episode": "site-media/episode-promotion-branding.mp4"
+ },
+ "media-marketing": {
+  "clip": "site-media/09-media-marketing.mp4",
+  "image": [
+   {
+    "src": "site-assets/host-media-marketing-480.webp",
+    "width": 480,
+    "height": 270
+   },
+   {
+    "src": "site-assets/host-media-marketing-960.webp",
+    "width": 960,
+    "height": 540
+   }
+  ],
+  "episode": "site-media/episode-media-marketing.mp4"
+ },
+ "ai-podcast": {
+  "clip": "site-media/10-ai-podcast.mp4",
+  "image": [
+   {
+    "src": "site-assets/host-ai-podcast-480.webp",
+    "width": 480,
+    "height": 270
+   },
+   {
+    "src": "site-assets/host-ai-podcast-960.webp",
+    "width": 960,
+    "height": 540
+   }
+  ],
+  "episode": "site-media/episode-ai-podcast.mp4"
+ },
+ "hero": {
+  "clip": "site-media/hero.mp4",
+  "image": [
+   {
+    "src": "site-assets/hero-800.webp",
+    "width": 800,
+    "height": 450
+   },
+   {
+    "src": "site-assets/hero-1280.webp",
+    "width": 1280,
+    "height": 720
+   }
+  ]
+ },
+ "showreel": {
+  "clip": "site-media/showreel.mp4",
+  "image": [
+   {
+    "src": "site-assets/showreel-640.webp",
+    "width": 640,
+    "height": 360
+   },
+   {
+    "src": "site-assets/showreel-1280.webp",
+    "width": 1280,
+    "height": 720
+   }
+  ]
+ },
+ "masked-five": {
+  "image": [
+   {
+    "src": "site-assets/masked-five-720.webp",
+    "width": 720,
+    "height": 360
+   },
+   {
+    "src": "site-assets/masked-five-1280.webp",
+    "width": 1280,
+    "height": 640
+   }
+  ]
+ },
+ "masked-three": {
+  "image": [
+   {
+    "src": "site-assets/masked-three-560.webp",
+    "width": 560,
+    "height": 560
+   },
+   {
+    "src": "site-assets/masked-three-1024.webp",
+    "width": 1024,
+    "height": 1024
+   }
+  ]
+ },
+ "logo-bigivomusic": {
+  "image": [
+   {
+    "src": "site-assets/logo-bigivomusic-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-ditas.delhi": {
+  "image": [
+   {
+    "src": "site-assets/logo-ditas.delhi-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-etnica_official": {
+  "image": [
+   {
+    "src": "site-assets/logo-etnica_official-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-hexagonadvisorydxb": {
+  "image": [
+   {
+    "src": "site-assets/logo-hexagonadvisorydxb-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-kontent__wala": {
+  "image": [
+   {
+    "src": "site-assets/logo-kontent__wala-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-masterdeepakhairexpert": {
+  "image": [
+   {
+    "src": "site-assets/logo-masterdeepakhairexpert-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-minarafilm": {
+  "image": [
+   {
+    "src": "site-assets/logo-minarafilm-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-minifilmsofficial": {
+  "image": [
+   {
+    "src": "site-assets/logo-minifilmsofficial-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-nirmooha": {
+  "image": [
+   {
+    "src": "site-assets/logo-nirmooha-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-onixrenewable": {
+  "image": [
+   {
+    "src": "site-assets/logo-onixrenewable-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-popconme": {
+  "image": [
+   {
+    "src": "site-assets/logo-popconme-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-progovindaindia": {
+  "image": [
+   {
+    "src": "site-assets/logo-progovindaindia-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-rustomjee_spaces": {
+  "image": [
+   {
+    "src": "site-assets/logo-rustomjee_spaces-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-saurasyateas": {
+  "image": [
+   {
+    "src": "site-assets/logo-saurasyateas-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-sonalijain_fashion": {
+  "image": [
+   {
+    "src": "site-assets/logo-sonalijain_fashion-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-thaneskyrisers": {
+  "image": [
+   {
+    "src": "site-assets/logo-thaneskyrisers-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ },
+ "logo-thebridalstorybyjito": {
+  "image": [
+   {
+    "src": "site-assets/logo-thebridalstorybyjito-150.webp",
+    "width": 150,
+    "height": 150
+   }
+  ]
+ }
+}

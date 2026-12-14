@@ -1,0 +1,522 @@
+{
+ "brand": {
+  "name": "INU Media",
+  "url": "https://inuxsynapsis.vercel.app"
+ },
+ "music": {
+  "volume": 0.32
+ },
+ "navigation": [
+  {
+   "label": "Home",
+   "href": "/"
+  },
+  {
+   "label": "About",
+   "href": "/about"
+  },
+  {
+   "label": "Services",
+   "href": "/services"
+  },
+  {
+   "label": "Portfolio",
+   "href": "/portfolio"
+  },
+  {
+   "label": "Gallery",
+   "href": "/gallery"
+  },
+  {
+   "label": "AI Podcast",
+   "href": "/ai-podcast"
+  },
+  {
+   "label": "Clients",
+   "href": "/clients"
+  }
+ ],
+ "talk": {
+  "label": "Let’s talk",
+  "href": "/lets-talk"
+ },
+ "footer": {
+  "line": "360° Creative, Marketing & Production Agency. Mumbai, India.",
+  "socials": [
+   {
+    "label": "INU Media on Instagram",
+    "href": "https://www.instagram.com/inumedia.agency/",
+    "icon": "instagram"
+   },
+   {
+    "label": "Sahil Kohli, founder, on LinkedIn",
+    "href": "https://www.linkedin.com/in/sahil-kohli-0276a636/",
+    "icon": "linkedin"
+   }
+  ]
+ },
+ "stats": [
+  [
+   "150+",
+   "Clients"
+  ],
+  [
+   "300+",
+   "Campaigns Delivered"
+  ],
+  [
+   "500+",
+   "Videos & Ads Produced"
+  ],
+  [
+   "10M+",
+   "Digital Reach Generated"
+  ]
+ ],
+ "closing": {
+  "title": [
+   "Building something",
+   "extraordinary?"
+  ],
+  "line": "Let’s turn your idea into a powerful story.",
+  "button": "Start Your Project"
+ },
+ "whyUs": [
+  [
+   "End-to-End Solutions",
+   "All services under one roof"
+  ],
+  [
+   "Creative + Tech Integration",
+   "Blend of art, strategy, and technology"
+  ],
+  [
+   "ROI-Driven",
+   "Every campaign is designed for measurable growth"
+  ],
+  [
+   "Trusted Network",
+   "Media houses, influencers, production teams, and global platforms"
+  ]
+ ],
+ "home": {
+  "title": "INU Media | 360° Creative, Marketing & Production Agency, Mumbai",
+  "description": "A 360° Creative, Marketing & Production Agency delivering powerful campaigns, high-end visuals, and performance-driven growth for brands in the digital age.",
+  "hero": {
+   "title": [
+    "Turning Ideas Into",
+    "Impactful Stories"
+   ],
+   "line": "A 360° Creative, Marketing & Production Agency delivering powerful campaigns, high-end visuals, and performance-driven growth for brands in the digital age.",
+   "primary": "Explore Our Work",
+   "secondary": "Get In Touch"
+  },
+  "about": {
+   "title": [
+    "We Build Brands",
+    "That Stand Out"
+   ],
+   "body": "Based in Mumbai, INU Media combines creativity, strategy, technology, and production under one roof. From digital marketing and performance campaigns to cinematic video production, VFX, PR, and influencer marketing — we craft end-to-end solutions that help brands lead with confidence.",
+   "button": "More About Us"
+  },
+  "services": {
+   "title": [
+    "Our",
+    "Services"
+   ],
+   "button": "View All Services"
+  },
+  "showreel": {
+   "title": [
+    "Our Work Speaks",
+    "in Frames"
+   ],
+   "line": "A curated reel showcasing our films, ads, campaigns, design, and VFX projects.",
+   "play": "Play the showreel",
+   "button": "See the portfolio"
+  },
+  "brands": {
+   "title": [
+    "Brands That",
+    "Trust Us"
+   ],
+   "line": "Over 150+ clients across entertainment, corporate, fashion, tech, hospitality, and creator industries.",
+   "button": "Meet our clients"
+  }
+ },
+ "about": {
+  "title": "About INU Media | Where Creativity Meets Strategy",
+  "description": "INU Media is a Mumbai-based 360° creative, marketing, and production company helping brands grow through purposeful storytelling, integrated strategies, and high-quality content.",
+  "hero": {
+   "title": [
+    "Where Creativity",
+    "Meets Strategy"
+   ]
+  },
+  "vision": [
+   "INU Media is a Mumbai-based 360° creative, marketing, and production company helping brands grow through purposeful storytelling, integrated strategies, and high-quality content.",
+   "We merge creativity with performance to deliver work that not only looks great — but drives real results."
+  ],
+  "philosophy": {
+   "title": [
+    "Our",
+    "Philosophy"
+   ],
+   "line": "We believe every brand has a story. Our job is to tell it in the most compelling way possible — through visuals, campaigns, and digital experiences that stay memorable.",
+   "pillars": [
+    "Creative Excellence",
+    "Data-Driven Strategy",
+    "Tech + Story Integration",
+    "End-to-End Execution"
+   ]
+  },
+  "apart": {
+   "title": [
+    "What Sets",
+    "Us Apart"
+   ],
+   "items": [
+    "In-house production & VFX",
+    "Dedicated performance marketing team",
+    "Strong PR & influencer network",
+    "Weekly reporting & optimization",
+    "Multi-industry experience",
+    "Trend-focused, viral-first approach"
+   ]
+  },
+  "team": {
+   "title": [
+    "Our",
+    "Team"
+   ],
+   "line": "A passionate team of filmmakers, designers, marketers, strategists, editors, VFX artists, and communication experts working as one unit to build lasting brand stories.",
+   "founder": "Sahil Kohli",
+   "role": "Founder"
+  },
+  "masked": {
+   "title": [
+    "The Masked",
+    "Five"
+   ],
+   "line": "A symbolic team of forces representing our 360° agency.",
+   "items": [
+    [
+     "The Voice",
+     "PR & Digital Marketing",
+     "Amplifies, connects, and makes the brand heard everywhere."
+    ],
+    [
+     "The Strategist",
+     "Ads, Website & Performance Marketing",
+     "The sharp planner who hits every target with precision and data-driven power."
+    ],
+    [
+     "The Illusionist",
+     "VFX",
+     "The magician of visuals who bends reality and creates the impossible."
+    ],
+    [
+     "The Maker",
+     "Production",
+     "The hands-on creator who directs, builds, and transforms vision into cinema."
+    ],
+    [
+     "The Connector",
+     "Influencer Marketing",
+     "The bridge between brand and audience, turning influence into impact."
+    ]
+   ]
+  }
+ },
+ "services": {
+  "title": "Services | 360° Creative, Marketing & Production | INU Media",
+  "description": "Everything your brand needs — from creative ideation to execution — under one roof.",
+  "hero": {
+   "title": [
+    "360° Creative, Marketing",
+    "& Production Services"
+   ],
+   "line": "Everything your brand needs — from creative ideation to execution — under one roof."
+  },
+  "why": {
+   "title": [
+    "Why",
+    "Choose Us"
+   ]
+  }
+ },
+ "portfolio": {
+  "title": "Portfolio | Films, Campaigns, Design & PR by INU Media",
+  "description": "A curated reel showcasing our films, ads, campaigns, design, and VFX projects.",
+  "hero": {
+   "title": [
+    "Our Work Speaks",
+    "in Frames"
+   ],
+   "line": "A curated reel showcasing our films, ads, campaigns, design, and VFX projects."
+  }
+ },
+ "gallery": {
+  "title": "Gallery | Our Work. Our Vision. | INU Media",
+  "description": "A curated collection of campaigns, films, designs, and digital experiences crafted for brands across industries.",
+  "hero": {
+   "title": [
+    "Our Work.",
+    "Our Vision."
+   ],
+   "line": "A curated collection of campaigns, films, designs, and digital experiences crafted for brands across industries."
+  },
+  "video": {
+   "title": [
+    "Video",
+    "Showcase"
+   ],
+   "groups": [
+    [
+     "ad-films",
+     "Ad Films"
+    ],
+    [
+     "brand-films",
+     "Brand Films"
+    ],
+    [
+     "music-videos",
+     "Music Videos"
+    ],
+    [
+     "reels",
+     "Social Media Reels"
+    ],
+    [
+     "vfx",
+     "Motion graphics & VFX"
+    ]
+   ]
+  },
+  "design": {
+   "title": [
+    "Design",
+    "Showcase"
+   ],
+   "groups": [
+    [
+     "posters",
+     "Posters"
+    ],
+    [
+     "campaigns",
+     "Campaign Creatives"
+    ],
+    [
+     "branding",
+     "Branding"
+    ],
+    [
+     "ui-ux",
+     "UI/UX"
+    ]
+   ]
+  }
+ },
+ "clients": {
+  "title": "Clients | A Legacy Built With 150+ Clients | INU Media",
+  "description": "We have collaborated with startups, corporates, creators, celebrities, luxury brands, and global enterprises.",
+  "hero": {
+   "title": [
+    "A Legacy Built",
+    "With 150+ Clients"
+   ],
+   "line": "We have collaborated with startups, corporates, creators, celebrities, luxury brands, and global enterprises."
+  },
+  "stats": [
+   [
+    "150+",
+    "Clients"
+   ],
+   [
+    "10M+",
+    "Audience Impact"
+   ],
+   [
+    "300+",
+    "Campaigns Delivered"
+   ]
+  ],
+  "sites": {
+   "title": [
+    "Websites",
+    "We Built"
+   ]
+  },
+  "items": [
+   [
+    "Nirmooha",
+    "Fashion",
+    "nirmooha"
+   ],
+   [
+    "Sonali Jain",
+    "Fashion",
+    "sonalijain_fashion"
+   ],
+   [
+    "Etnica",
+    "Fashion",
+    "etnica_official"
+   ],
+   [
+    "Pro Govinda League",
+    "Sports",
+    "progovindaindia"
+   ],
+   [
+    "Hexagon Advisory",
+    "Business advisory, Dubai",
+    "hexagonadvisorydxb"
+   ],
+   [
+    "Rustomjee",
+    "Real estate",
+    "rustomjee_spaces"
+   ],
+   [
+    "Wadan Developments",
+    "Real estate, Dubai",
+    "wadandevelopments",
+    1
+   ],
+   [
+    "Aerobott",
+    "Drones",
+    "aerobott_drone",
+    1
+   ],
+   [
+    "Mini Films",
+    "Film studio",
+    "minifilmsofficial"
+   ],
+   [
+    "Onix Renewable",
+    "Renewable energy",
+    "onixrenewable"
+   ],
+   [
+    "Thane Skyrisers",
+    "Cricket",
+    "thaneskyrisers"
+   ],
+   [
+    "POPCON Middle East",
+    "Pop culture festival",
+    "popconme"
+   ],
+   [
+    "Saurasya Teas",
+    "Wellness teas",
+    "saurasyateas"
+   ],
+   [
+    "Ditas",
+    "Restro and bar, Delhi",
+    "ditas.delhi"
+   ],
+   [
+    "Master Deepak",
+    "Hair expert",
+    "masterdeepakhairexpert"
+   ],
+   [
+    "Minara Film",
+    "Film",
+    "minarafilm"
+   ],
+   [
+    "The Bridal Story",
+    "Exhibition by JITO",
+    "thebridalstorybyjito"
+   ],
+   [
+    "Kontentwala",
+    "Film production",
+    "kontent__wala"
+   ],
+   [
+    "Big Ivo Music",
+    "Music label",
+    "bigivomusic"
+   ],
+   [
+    "Mentorr Maven",
+    "Film studio",
+    "",
+    1
+   ],
+   [
+    "Active Consultants",
+    "Overseas recruitment",
+    "",
+    1
+   ]
+  ]
+ },
+ "podcast": {
+  "title": "AI Podcast Production | INU Media",
+  "description": "AI-Powered Podcasts for Modern Brands. Smart storytelling using AI hosts, ideation, and visual podcast setups designed for maximum audience engagement.",
+  "hero": {
+   "title": [
+    "AI-Powered Podcasts",
+    "for Modern Brands"
+   ],
+   "line": "Smart storytelling using AI hosts, ideation, and visual podcast setups designed for maximum audience engagement.",
+   "button": "Start Your Podcast"
+  },
+  "episodes": {
+   "title": [
+    "Meet",
+    "Our Hosts"
+   ],
+   "line": "Your voice. Our AI-powered storytelling."
+  },
+  "steps": {
+   "title": [
+    "How It",
+    "Works"
+   ],
+   "items": [
+    "Ideation & Topic Research",
+    "Scriptwriting",
+    "AI Avatar Creation / Voice AI",
+    "Visual Backgrounds & Editing",
+    "Distribution Across Platforms",
+    "Short Clips for Social Media"
+   ]
+  },
+  "includes": {
+   "title": [
+    "What You",
+    "Get"
+   ]
+  },
+  "closing": {
+   "title": [
+    "Your voice.",
+    "Our storytelling."
+   ],
+   "line": "AI-powered podcasts, from the first topic to the last short clip.",
+   "button": "Start Your Podcast"
+  }
+ },
+ "contact": {
+  "title": "Contact | Let’s Build Something Exceptional | INU Media",
+  "description": "Share your project details, and our team will get back to you within 24 hours.",
+  "hero": {
+   "title": [
+    "Let’s Build",
+    "Something Exceptional"
+   ],
+   "line": "Share your project details, and our team will get back to you within 24 hours."
+  }
+ }
+}

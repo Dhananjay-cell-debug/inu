@@ -1,6 +1,6 @@
 node_modules/
 dist/
-site/
+/site/
 qa/
 archive-before-rebuild/
 rebuild/
@@ -11,3 +11,4 @@ rebuild/
 
 .vercel
 build/.art-cache/
+__pycache__/

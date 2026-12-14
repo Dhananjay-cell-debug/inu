@@ -1,458 +1,1232 @@
 {
- "brand": {
-  "title": "Portfolio — INU Media | Ideas That Deliver",
-  "description": "From brands to films, startups to global businesses. Explore the stories INU Media has helped build, grow and make unforgettable."
- },
- "hero": {
-  "eyebrow": "Our work",
-  "heading": [
-   "Ideas",
-   "that"
-  ],
-  "accent": "Deliver",
-  "description": "From brands to films, startups to global businesses — here’s a look at the stories we’ve helped build, grow and make unforgettable.",
-  "principles": [
-   "Different brands",
-   "Same obsession",
-   "Real impact"
-  ],
-  "wallWords": [
-   "Brands",
-   "Films",
-   "People",
-   "Culture",
-   "& beyond"
-  ],
-  "chairWords": [
-   "Good",
-   "stories",
-   "build",
-   "brands"
-  ]
- },
- "work": {
-  "eyebrow": "The work, chapter by chapter",
-  "heading": [
-   "Work made for"
-  ],
-  "accent": "every screen.",
-  "description": "One studio, every discipline under one roof. Scroll through the work by kind — design, video, marketing, web, PR and more — and drag any row sideways to keep going."
- },
  "projects": [
   {
-   "id": "zouq",
-   "title": "Zouq",
-   "subtitle": "Masala brand",
-   "category": "Brand identity · Packaging · Content",
+   "id": "wadan",
+   "title": "Wadan Developments",
+   "category": "AI app film, Dubai Islands",
    "tags": [
-    "design-creative"
+    "production-vfx"
    ],
-   "video": ""
+   "group": "ad-films",
+   "href": "https://www.instagram.com/p/DSxNVSzEW_8/",
+   "clip": "site-media/wadan.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-wadan-420.webp",
+     "width": 420,
+     "height": 236
+    },
+    {
+     "src": "site-assets/work-wadan-840.webp",
+     "width": 840,
+     "height": 472
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "title": "M4 Group",
+   "category": "Behind the scenes of a real estate film",
+   "tags": [
+    "production-vfx"
+   ],
+   "group": "brand-films",
+   "href": "https://www.instagram.com/p/Dd59VzEpch_/",
+   "clip": "site-media/m4-behind-the-scenes.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-m4-420.webp",
+     "width": 420,
+     "height": 236
+    },
+    {
+     "src": "site-assets/work-m4-840.webp",
+     "width": 840,
+     "height": 472
+    }
+   ]
+  },
+  {
+   "id": "etnica-pink",
+   "title": "Etnica",
+   "category": "Fashion film and stills",
+   "tags": [
+    "production-vfx"
+   ],
+   "group": "brand-films",
+   "href": "https://www.instagram.com/p/DU3dml3CkUb/",
+   "clip": "site-media/etnica-pink-city.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-etnica-pink-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
+  },
+  {
+   "id": "pgl-batman",
+   "title": "Pro Govinda League",
+   "category": "Desi Batman, Season 4 film",
+   "tags": [
+    "production-vfx",
+    "promotion-branding"
+   ],
+   "group": "ad-films",
+   "href": "https://www.instagram.com/p/DgFRsvzhTMP/",
+   "clip": "site-media/pgl-batman.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-pgl-batman-420.webp",
+     "width": 420,
+     "height": 236
+    },
+    {
+     "src": "site-assets/work-pgl-batman-840.webp",
+     "width": 840,
+     "height": 472
+    }
+   ]
+  },
+  {
+   "id": "onix",
+   "title": "Onix Renewable",
+   "category": "CGI for an ad film",
+   "tags": [
+    "production-vfx"
+   ],
+   "group": "vfx",
+   "href": "https://www.instagram.com/p/DPLt9GCiAJZ/",
+   "image": [
+    {
+     "src": "site-assets/work-onix-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
+  },
+  {
+   "id": "etnica-veil",
+   "title": "Etnica",
+   "category": "Campaign still",
+   "tags": [
+    "production-vfx"
+   ],
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/DUznNASCv5x/",
+   "image": [
+    {
+     "src": "site-assets/work-etnica-veil-420.webp",
+     "width": 420,
+     "height": 560
+    },
+    {
+     "src": "site-assets/work-etnica-veil-840.webp",
+     "width": 840,
+     "height": 1120
+    }
+   ]
+  },
+  {
+   "id": "kontentwala",
+   "title": "Kontentwala Productions",
+   "category": "Interiors film",
+   "tags": [
+    "production-vfx"
+   ],
+   "group": "brand-films",
+   "href": "https://www.instagram.com/p/DW4KrBqIJfS/",
+   "clip": "site-media/kontentwala-home.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-kontentwala-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
+  },
+  {
+   "id": "aa-toh-sahi",
+   "title": "Aa Toh Sahi",
+   "category": "Song video, Bigivo Music",
+   "tags": [
+    "production-vfx"
+   ],
+   "group": "music-videos",
+   "href": "https://www.instagram.com/p/DIs7trvADpm/",
+   "clip": "site-media/aa-toh-sahi.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-aa-toh-sahi-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
+  },
+  {
+   "id": "falaknuma",
+   "title": "Pro Govinda League",
+   "category": "Grand welcome at Falaknuma Palace",
+   "tags": [
+    "production-vfx",
+    "promotion-branding"
+   ],
+   "group": "brand-films",
+   "href": "https://www.instagram.com/p/Da-z0zloGBt/",
+   "clip": "site-media/falaknuma.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-falaknuma-420.webp",
+     "width": 420,
+     "height": 236
+    },
+    {
+     "src": "site-assets/work-falaknuma-840.webp",
+     "width": 840,
+     "height": 472
+    }
+   ]
+  },
+  {
+   "id": "etnica-arches",
+   "title": "Etnica",
+   "category": "Campaign still",
+   "tags": [
+    "production-vfx"
+   ],
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/DU7iNmDCheM/",
+   "image": [
+    {
+     "src": "site-assets/work-etnica-arches-420.webp",
+     "width": 420,
+     "height": 560
+    },
+    {
+     "src": "site-assets/work-etnica-arches-840.webp",
+     "width": 840,
+     "height": 1120
+    }
+   ]
   },
   {
    "id": "aerobott",
    "title": "Aerobott",
-   "subtitle": "Drone tech",
-   "category": "Brand identity · Website · Content",
+   "category": "Design, social media and lead generation",
    "tags": [
-    "design-creative",
-    "web-tech"
+    "graphic-design-branding",
+    "digital-marketing"
    ],
-   "home": true,
-   "homeArt": "aerobott",
-   "video": ""
-  },
-  {
-   "id": "bliss",
-   "title": "Bliss Salon",
-   "subtitle": "",
-   "category": "Brand strategy · Social media",
-   "tags": [
-    "design-creative",
-    "social-media"
-   ],
-   "video": ""
-  },
-  {
-   "id": "chemist-king",
-   "title": "Chemist King",
-   "subtitle": "Pharma retail",
-   "category": "Branding · Store content · ORM",
-   "tags": [
-    "design-creative",
-    "social-media"
-   ],
-   "video": ""
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/DgC3GV3CHEW/",
+   "image": [
+    {
+     "src": "site-assets/work-aerobott-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-aerobott-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
   },
   {
    "id": "hexagon",
    "title": "Hexagon Advisory",
-   "subtitle": "UAE",
-   "category": "Brand identity · Website",
+   "category": "Digital presence, Dubai",
    "tags": [
-    "design-creative",
-    "web-tech"
+    "graphic-design-branding",
+    "digital-marketing"
    ],
-   "video": ""
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/DfUqOElOd2H/",
+   "image": [
+    {
+     "src": "site-assets/work-hexagon-420.webp",
+     "width": 420,
+     "height": 560
+    },
+    {
+     "src": "site-assets/work-hexagon-840.webp",
+     "width": 840,
+     "height": 1121
+    }
+   ]
   },
   {
-   "id": "sonali-jain",
+   "id": "shyam-sang-holi",
+   "title": "Shyam Sang Holi",
+   "category": "Song poster, Saregama Bhakti",
+   "tags": [
+    "graphic-design-branding"
+   ],
+   "group": "posters",
+   "href": "https://www.instagram.com/p/DVMIcapDTqn/",
+   "image": [
+    {
+     "src": "site-assets/work-shyam-sang-holi-420.webp",
+     "width": 420,
+     "height": 520
+    },
+    {
+     "src": "site-assets/work-shyam-sang-holi-840.webp",
+     "width": 840,
+     "height": 1039
+    }
+   ]
+  },
+  {
+   "id": "sita-ram",
+   "title": "Sita Ram Sita Ram",
+   "category": "Song poster, Chaitanya Kanhai",
+   "tags": [
+    "graphic-design-branding"
+   ],
+   "group": "posters",
+   "href": "https://www.instagram.com/p/DWn9IlojX2T/",
+   "image": [
+    {
+     "src": "site-assets/work-sita-ram-420.webp",
+     "width": 420,
+     "height": 527
+    },
+    {
+     "src": "site-assets/work-sita-ram-840.webp",
+     "width": 840,
+     "height": 1054
+    }
+   ]
+  },
+  {
+   "id": "living-edge",
+   "title": "Living on the Edge",
+   "category": "Magazine cover",
+   "tags": [
+    "graphic-design-branding"
+   ],
+   "group": "branding",
+   "href": "https://www.instagram.com/p/DLzfgW9SmFO/",
+   "image": [
+    {
+     "src": "site-assets/work-living-edge-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-living-edge-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
+  },
+  {
+   "id": "light-your-brand",
+   "title": "We Light Your Brand",
+   "category": "INU Media campaign",
+   "tags": [
+    "graphic-design-branding"
+   ],
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/DbGBuI0tNNm/",
+   "image": [
+    {
+     "src": "site-assets/work-light-your-brand-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-light-your-brand-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
+  },
+  {
+   "id": "labour-day",
+   "title": "1 May, Labour Day",
+   "category": "INU Media poster",
+   "tags": [
+    "graphic-design-branding"
+   ],
+   "group": "posters",
+   "href": "https://www.instagram.com/p/DXyh0x0DcF5/",
+   "image": [
+    {
+     "src": "site-assets/work-labour-day-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-labour-day-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
+  },
+  {
+   "id": "buddha",
+   "title": "Buddha Purnima",
+   "category": "INU Media poster",
+   "tags": [
+    "graphic-design-branding"
+   ],
+   "group": "posters",
+   "href": "https://www.instagram.com/p/DXyfBxijd2S/",
+   "image": [
+    {
+     "src": "site-assets/work-buddha-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-buddha-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
+  },
+  {
+   "id": "delusion",
+   "title": "Delusion of Doubles",
+   "category": "Film poster",
+   "tags": [
+    "graphic-design-branding"
+   ],
+   "group": "posters",
+   "href": "https://www.instagram.com/p/C1uZezBoF6u/",
+   "image": [
+    {
+     "src": "site-assets/work-delusion-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-delusion-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
+  },
+  {
+   "id": "hungry",
+   "title": "What Your Brand Is Hungry For",
+   "category": "INU Media campaign",
+   "tags": [
+    "graphic-design-branding"
+   ],
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/DbGBTrCte4r/",
+   "image": [
+    {
+     "src": "site-assets/work-hungry-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-hungry-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
+  },
+  {
+   "id": "maharashtra",
+   "title": "Maharashtra Day",
+   "category": "INU Media poster",
+   "tags": [
+    "graphic-design-branding"
+   ],
+   "group": "posters",
+   "href": "https://www.instagram.com/p/DXy1kMhDRJb/",
+   "image": [
+    {
+     "src": "site-assets/work-maharashtra-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-maharashtra-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
+  },
+  {
+   "id": "rebrand",
+   "title": "INU Media",
+   "category": "The rebrand",
+   "tags": [
+    "graphic-design-branding"
+   ],
+   "group": "branding",
+   "href": "https://www.instagram.com/p/C-qA56mtq5-/",
+   "image": [
+    {
+     "src": "site-assets/work-rebrand-420.webp",
+     "width": 420,
+     "height": 420
+    },
+    {
+     "src": "site-assets/work-rebrand-840.webp",
+     "width": 840,
+     "height": 840
+    }
+   ]
+  },
+  {
+   "id": "gujarat",
+   "title": "Gujarat Day",
+   "category": "INU Media poster",
+   "tags": [
+    "graphic-design-branding"
+   ],
+   "group": "posters",
+   "href": "https://www.instagram.com/p/DXyhuuwjRLA/",
+   "image": [
+    {
+     "src": "site-assets/work-gujarat-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-gujarat-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
+  },
+  {
+   "id": "gustaakhiyan",
+   "title": "Aankhon Ki Gustaakhiyan",
+   "category": "Digital management, Mini Films",
+   "tags": [
+    "digital-marketing",
+    "pr-media"
+   ],
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/DOTVBZ0iHNi/",
+   "image": [
+    {
+     "src": "site-assets/work-gustaakhiyan-420.webp",
+     "width": 420,
+     "height": 520
+    },
+    {
+     "src": "site-assets/work-gustaakhiyan-840.webp",
+     "width": 840,
+     "height": 1040
+    }
+   ]
+  },
+  {
+   "id": "skyrisers-bowlers",
+   "title": "Thane Skyrisers",
+   "category": "Player reels, WT20 Mumbai",
+   "tags": [
+    "digital-marketing"
+   ],
+   "group": "reels",
+   "href": "https://www.instagram.com/p/DYmxJdRtQN9/",
+   "clip": "site-media/skyrisers-bowlers.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-skyrisers-bowlers-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
+  },
+  {
+   "id": "gustaakhiyan-2",
+   "title": "Aankhon Ki Gustaakhiyan",
+   "category": "Behind the scenes content",
+   "tags": [
+    "digital-marketing"
+   ],
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/DOmNbszDcf5/",
+   "image": [
+    {
+     "src": "site-assets/work-gustaakhiyan-2-420.webp",
+     "width": 420,
+     "height": 560
+    },
+    {
+     "src": "site-assets/work-gustaakhiyan-2-840.webp",
+     "width": 840,
+     "height": 1120
+    }
+   ]
+  },
+  {
+   "id": "skyrisers-khushi",
+   "title": "Thane Skyrisers",
+   "category": "Khushi Bhatia interview reel",
+   "tags": [
+    "digital-marketing"
+   ],
+   "group": "reels",
+   "href": "https://www.instagram.com/p/DYpb5zRNGKf/",
+   "clip": "site-media/skyrisers-khushi.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-skyrisers-khushi-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
+  },
+  {
+   "id": "window",
+   "title": "Social Media Marketing",
+   "category": "INU Media campaign",
+   "tags": [
+    "digital-marketing"
+   ],
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/DeTrWp4DuCK/",
+   "image": [
+    {
+     "src": "site-assets/work-window-420.webp",
+     "width": 420,
+     "height": 554
+    },
+    {
+     "src": "site-assets/work-window-840.webp",
+     "width": 840,
+     "height": 1108
+    }
+   ]
+  },
+  {
+   "id": "bachcha-gang",
+   "title": "Bachcha Gang",
+   "category": "Film campaign, Mentorr Maven",
+   "tags": [
+    "digital-marketing"
+   ],
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/DT-eul1CFmQ/",
+   "image": [
+    {
+     "src": "site-assets/work-bachcha-gang-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-bachcha-gang-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
+  },
+  {
+   "id": "gudi-padwa",
+   "title": "Gudi Padwa",
+   "category": "INU Media post",
+   "tags": [
+    "digital-marketing"
+   ],
+   "group": "posters",
+   "href": "https://www.instagram.com/p/DWDnevrDQi8/",
+   "image": [
+    {
+     "src": "site-assets/work-gudi-padwa-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-gudi-padwa-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
+  },
+  {
+   "id": "nirmooha",
+   "title": "Nirmooha",
+   "category": "Fashion store",
+   "tags": [
+    "website-development"
+   ],
+   "group": "ui-ux",
+   "href": "http://www.nirmohafashionhouse.com/",
+   "image": [
+    {
+     "src": "site-assets/work-nirmooha-420.webp",
+     "width": 420,
+     "height": 262
+    },
+    {
+     "src": "site-assets/work-nirmooha-840.webp",
+     "width": 840,
+     "height": 525
+    }
+   ]
+  },
+  {
+   "id": "active",
+   "title": "Active Consultants",
+   "category": "Recruitment website",
+   "tags": [
+    "website-development"
+   ],
+   "group": "ui-ux",
+   "href": "https://activehrd.com/",
+   "image": [
+    {
+     "src": "site-assets/work-active-420.webp",
+     "width": 420,
+     "height": 262
+    },
+    {
+     "src": "site-assets/work-active-840.webp",
+     "width": 840,
+     "height": 525
+    }
+   ]
+  },
+  {
+   "id": "mentorr",
+   "title": "Mentorr Maven Entertainment",
+   "category": "Film studio website",
+   "tags": [
+    "website-development"
+   ],
+   "group": "ui-ux",
+   "href": "https://mentorr-maven-dhananjay.vercel.app/",
+   "image": [
+    {
+     "src": "site-assets/work-mentorr-420.webp",
+     "width": 420,
+     "height": 262
+    },
+    {
+     "src": "site-assets/work-mentorr-840.webp",
+     "width": 840,
+     "height": 525
+    }
+   ]
+  },
+  {
+   "id": "nirmooha-m",
+   "title": "Nirmooha",
+   "category": "The store on a phone",
+   "tags": [
+    "website-development"
+   ],
+   "group": "ui-ux",
+   "href": "http://www.nirmohafashionhouse.com/",
+   "image": [
+    {
+     "src": "site-assets/work-nirmooha-m-420.webp",
+     "width": 420,
+     "height": 840
+    }
+   ]
+  },
+  {
+   "id": "active-m",
+   "title": "Active Consultants",
+   "category": "The site on a phone",
+   "tags": [
+    "website-development"
+   ],
+   "group": "ui-ux",
+   "href": "https://activehrd.com/",
+   "image": [
+    {
+     "src": "site-assets/work-active-m-420.webp",
+     "width": 420,
+     "height": 840
+    }
+   ]
+  },
+  {
+   "id": "mentorr-m",
+   "title": "Mentorr Maven Entertainment",
+   "category": "The site on a phone",
+   "tags": [
+    "website-development"
+   ],
+   "group": "ui-ux",
+   "href": "https://mentorr-maven-dhananjay.vercel.app/",
+   "image": [
+    {
+     "src": "site-assets/work-mentorr-m-420.webp",
+     "width": 420,
+     "height": 840
+    }
+   ]
+  },
+  {
+   "id": "devi",
+   "title": "Sonali Jain, Devi",
+   "category": "Sushmita Sen at Bombay Times Fashion Week",
+   "tags": [
+    "pr-media"
+   ],
+   "group": "reels",
+   "href": "https://www.instagram.com/p/DgFD_d2BVhg/",
+   "clip": "site-media/devi-fashion-week.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-devi-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
+  },
+  {
+   "id": "hindustan-times",
+   "title": "Hindustan Times",
+   "category": "Press feature, Delusion of Doubles",
+   "tags": [
+    "pr-media"
+   ],
+   "group": "press",
+   "href": "https://www.instagram.com/p/C1xzQvRtxEZ/",
+   "image": [
+    {
+     "src": "site-assets/work-hindustan-times-420.webp",
+     "width": 420,
+     "height": 420
+    },
+    {
+     "src": "site-assets/work-hindustan-times-840.webp",
+     "width": 840,
+     "height": 840
+    }
+   ]
+  },
+  {
+   "id": "rakul",
    "title": "Sonali Jain",
-   "subtitle": "Fashion label",
-   "category": "Shopify build · Ecommerce design",
+   "category": "Rakul Preet Singh at Jaipur Times Fashion Week",
    "tags": [
-    "web-tech"
+    "pr-media"
    ],
-   "video": ""
+   "group": "reels",
+   "href": "https://www.instagram.com/p/Dft3ufyNKpo/",
+   "clip": "site-media/rakul-showstopper.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-rakul-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
   },
   {
-   "id": "ditas",
-   "title": "Ditas Delhi",
-   "subtitle": "Hospitality",
-   "category": "Website · Menu content · Listings",
+   "id": "the-print",
+   "title": "The Print",
+   "category": "Press feature, Avjeet Singh",
    "tags": [
-    "web-tech"
+    "pr-media"
    ],
-   "video": ""
+   "group": "press",
+   "href": "https://www.instagram.com/p/C1vyEGuIl2Y/",
+   "image": [
+    {
+     "src": "site-assets/work-the-print-420.webp",
+     "width": 420,
+     "height": 420
+    },
+    {
+     "src": "site-assets/work-the-print-840.webp",
+     "width": 840,
+     "height": 840
+    }
+   ]
   },
   {
-   "id": "rosa",
-   "title": "Rosa Builders",
-   "subtitle": "Real estate",
-   "category": "Website · Project microsites",
+   "id": "escobar",
+   "title": "The Skincare Answer Book",
+   "category": "Celebrity launch at Escobar",
    "tags": [
-    "web-tech"
+    "pr-media",
+    "promotion-branding"
    ],
-   "video": ""
+   "group": "reels",
+   "href": "https://www.instagram.com/p/Csq6W40sRAH/",
+   "clip": "site-media/escobar-book-launch.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-escobar-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
   },
   {
-   "id": "maarrich",
-   "title": "Maarrich",
-   "subtitle": "Movie",
-   "category": "Digital promotion · Content · PR",
+   "id": "mirzapur",
+   "title": "Mirzapur The Movie",
+   "category": "Trailer launch coverage",
    "tags": [
-    "video-production",
-    "pr-branding"
+    "pr-media"
    ],
-   "video": ""
+   "group": "reels",
+   "href": "https://www.instagram.com/p/Dc3D_x2vlnD/",
+   "clip": "site-media/mirzapur-trailer-launch.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-mirzapur-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
   },
   {
-   "id": "lavaste",
-   "title": "Lavaste",
-   "subtitle": "Film",
-   "category": "Campaign · Content · Social media",
+   "id": "etnica-plum",
+   "title": "Etnica with Mahekk",
+   "category": "Creator reel",
    "tags": [
-    "video-production",
-    "social-media"
+    "influencer-marketing"
    ],
-   "video": ""
+   "group": "reels",
+   "href": "https://www.instagram.com/p/DUf1rq9iMq-/",
+   "clip": "site-media/etnica-plum.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-etnica-plum-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
   },
   {
-   "id": "martin",
-   "title": "Martin",
-   "subtitle": "Movie",
-   "category": "Movie marketing · Trailer campaign",
+   "id": "rise-fall",
+   "title": "Rise and Fall",
+   "category": "Meme page campaign",
    "tags": [
-    "video-production",
-    "pr-branding"
+    "influencer-marketing"
    ],
-   "home": true,
-   "homeArt": "martin",
-   "video": ""
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/DfJVoZhhBC6/",
+   "image": [
+    {
+     "src": "site-assets/work-rise-fall-420.webp",
+     "width": 420,
+     "height": 747
+    },
+    {
+     "src": "site-assets/work-rise-fall-840.webp",
+     "width": 840,
+     "height": 1494
+    }
+   ]
   },
   {
-   "id": "jay",
-   "title": "Jay Bhattacharya",
-   "subtitle": "Sunzara (Song)",
-   "category": "Music promotion · Digital campaign",
+   "id": "etnica-olive",
+   "title": "Etnica with Mahekk",
+   "category": "Creator reel",
    "tags": [
-    "video-production",
-    "performance-marketing"
+    "influencer-marketing"
    ],
-   "video": ""
+   "group": "reels",
+   "href": "https://www.instagram.com/p/DWO28lJE136/",
+   "clip": "site-media/etnica-olive.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-etnica-olive-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
   },
   {
-   "id": "vrindavan",
-   "title": "Vrindavan Anthem",
-   "subtitle": "Song · Ganesh Acharya",
-   "category": "Music campaign · PR · Creator push",
+   "id": "zarina",
+   "title": "Anangsha Biswas",
+   "category": "Celebrity collaboration",
    "tags": [
-    "video-production",
-    "pr-branding"
+    "influencer-marketing"
    ],
-   "home": true,
-   "homeArt": "vrindavan",
-   "video": ""
+   "group": "reels",
+   "href": "https://www.instagram.com/p/DfO4Y6wuzxR/",
+   "image": [
+    {
+     "src": "site-assets/work-zarina-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
   },
   {
-   "id": "maa-thi",
-   "title": "Maa Thi Toh Baat Thi",
-   "subtitle": "Song",
-   "category": "Song promotion · Reels · Seeding",
+   "id": "etnica-marigold",
+   "title": "Etnica with Mahekk",
+   "category": "Creator reel",
    "tags": [
-    "video-production",
-    "social-media"
+    "influencer-marketing"
    ],
-   "home": true,
-   "homeArt": "maa",
-   "video": ""
+   "group": "reels",
+   "href": "https://www.instagram.com/p/DUXgCQbDPGa/",
+   "clip": "site-media/etnica-marigold.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-etnica-marigold-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
   },
   {
-   "id": "online-247",
-   "title": "Online 24/7",
-   "subtitle": "VFX work",
-   "category": "VFX · CGI · Post production",
+   "id": "pgl-one",
+   "title": "Pro Govinda League",
+   "category": "Season 4, day one",
    "tags": [
-    "video-production"
+    "promotion-branding"
    ],
-   "video": ""
+   "group": "reels",
+   "href": "https://www.instagram.com/p/DceS9BwImFy/",
+   "clip": "site-media/pgl-day-one.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-pgl-one-420.webp",
+     "width": 420,
+     "height": 236
+    },
+    {
+     "src": "site-assets/work-pgl-one-840.webp",
+     "width": 840,
+     "height": 472
+    }
+   ]
   },
   {
-   "id": "onyx",
-   "title": "Onyx Solar",
-   "subtitle": "CGI work",
-   "category": "CGI · Product visualisation",
+   "id": "bridal-2",
+   "title": "The Bridal Story",
+   "category": "Exhibition campaign, JITO Pune",
    "tags": [
-    "video-production"
+    "promotion-branding"
    ],
-   "video": ""
+   "group": "posters",
+   "href": "https://www.instagram.com/p/DHVg_U3iviN/",
+   "image": [
+    {
+     "src": "site-assets/work-bridal-2-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-bridal-2-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
   },
   {
-   "id": "dom",
-   "title": "DOM Productions",
-   "subtitle": "",
-   "category": "Video production · Branding",
+   "id": "popcon",
+   "title": "POPCON Dubai",
+   "category": "Pop culture festival, Skydive Dubai",
    "tags": [
-    "video-production",
-    "design-creative"
+    "promotion-branding"
    ],
-   "video": ""
+   "group": "campaigns",
+   "href": "https://www.instagram.com/p/C2wrEC5AV_h/",
+   "image": [
+    {
+     "src": "site-assets/work-popcon-420.webp",
+     "width": 420,
+     "height": 420
+    },
+    {
+     "src": "site-assets/work-popcon-840.webp",
+     "width": 840,
+     "height": 840
+    }
+   ]
   },
   {
-   "id": "lodha",
-   "title": "Lodha",
-   "subtitle": "Building a better life",
-   "category": "Performance marketing · Digital ads",
+   "id": "thea",
+   "title": "Frigga Fridays at THEA",
+   "category": "Bar night by Fly Events",
    "tags": [
-    "performance-marketing"
+    "promotion-branding"
    ],
-   "home": true,
-   "homeArt": "lodha",
-   "video": ""
+   "group": "reels",
+   "href": "https://www.instagram.com/p/CztWE-jvPI6/",
+   "clip": "site-media/thea-frigga-friday.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-thea-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
   },
   {
-   "id": "sunblond",
-   "title": "Sunblond",
-   "subtitle": "Channel partner, Lodha",
-   "category": "Lead generation · Meta & Google ads",
+   "id": "bridal",
+   "title": "The Bridal Story",
+   "category": "Exhibition campaign, JITO Pune",
    "tags": [
-    "performance-marketing"
+    "promotion-branding"
    ],
-   "video": ""
+   "group": "posters",
+   "href": "https://www.instagram.com/p/DHNx5QIogrO/",
+   "image": [
+    {
+     "src": "site-assets/work-bridal-420.webp",
+     "width": 420,
+     "height": 525
+    },
+    {
+     "src": "site-assets/work-bridal-840.webp",
+     "width": 840,
+     "height": 1050
+    }
+   ]
   },
   {
-   "id": "home-mentors",
-   "title": "Home Mentors",
-   "subtitle": "Channel partner, DLF",
-   "category": "Performance marketing · Lead management",
+   "id": "no-arguments",
+   "title": "No Arguments",
+   "category": "Single release",
    "tags": [
-    "performance-marketing",
-    "web-tech"
+    "promotion-branding"
    ],
-   "video": ""
+   "group": "posters",
+   "href": "https://www.instagram.com/p/C1uUUQuShyT/",
+   "image": [
+    {
+     "src": "site-assets/work-no-arguments-420.webp",
+     "width": 420,
+     "height": 420
+    },
+    {
+     "src": "site-assets/work-no-arguments-840.webp",
+     "width": 840,
+     "height": 840
+    }
+   ]
   },
   {
-   "id": "hdfc-sky",
-   "title": "HDFC Sky",
-   "subtitle": "Investing app",
-   "category": "Digital ads · Acquisition campaigns",
+   "id": "pgl-two",
+   "title": "Pro Govinda League",
+   "category": "Season 4, day two",
    "tags": [
-    "performance-marketing"
+    "promotion-branding"
    ],
-   "video": ""
+   "group": "reels",
+   "href": "https://www.instagram.com/p/Dcg13-Vov-S/",
+   "clip": "site-media/pgl-day-two.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-pgl-two-420.webp",
+     "width": 420,
+     "height": 236
+    },
+    {
+     "src": "site-assets/work-pgl-two-840.webp",
+     "width": 840,
+     "height": 472
+    }
+   ]
   },
   {
-   "id": "capswise",
-   "title": "Capswise Finance",
-   "subtitle": "",
-   "category": "Lead generation · Landing pages",
+   "id": "hosts",
+   "title": "Masked hosts, in conversation",
+   "category": "AI podcast set",
    "tags": [
-    "performance-marketing"
+    "ai-podcast-production"
    ],
-   "video": ""
+   "group": "ai",
+   "href": "/ai-podcast",
+   "clip": "site-media/10-ai-podcast.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-hosts-420.webp",
+     "width": 420,
+     "height": 236
+    },
+    {
+     "src": "site-assets/work-hosts-840.webp",
+     "width": 840,
+     "height": 472
+    }
+   ]
   },
   {
-   "id": "mini",
-   "title": "Mini Films",
-   "subtitle": "Profile management (Mansi Bangla)",
-   "category": "Social media · Digital strategy",
+   "id": "podcast-set",
+   "title": "On the podcast set",
+   "category": "Studio shoot",
    "tags": [
-    "social-media"
+    "ai-podcast-production",
+    "pr-media"
    ],
-   "video": ""
+   "group": "brand-films",
+   "href": "https://www.instagram.com/p/Dc3C-dAj6tj/",
+   "image": [
+    {
+     "src": "site-assets/work-podcast-set-420.webp",
+     "width": 420,
+     "height": 315
+    },
+    {
+     "src": "site-assets/work-podcast-set-840.webp",
+     "width": 840,
+     "height": 630
+    }
+   ]
   },
   {
-   "id": "shaz",
-   "title": "Shaz Big Wheels",
-   "subtitle": "Automotive",
-   "category": "Social media · Reels · Community",
+   "id": "podcast-edit",
+   "title": "Podcast clips",
+   "category": "Short-format edit",
    "tags": [
-    "social-media"
+    "ai-podcast-production"
    ],
-   "video": ""
+   "group": "reels",
+   "href": "https://www.instagram.com/p/De9Ffbxyj9d/",
+   "clip": "site-media/podcast-edit.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-podcast-edit-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
   },
   {
-   "id": "manerva",
-   "title": "Manerva Eventz",
-   "subtitle": "Tampa, Florida",
-   "category": "Event promotion · Social · Influencers",
+   "id": "host-production",
+   "title": "The production host",
+   "category": "AI podcast episode",
    "tags": [
-    "social-media",
-    "pr-branding"
+    "ai-podcast-production"
    ],
-   "video": ""
+   "group": "ai",
+   "href": "/ai-podcast",
+   "clip": "site-media/02-production-vfx.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-host-production-420.webp",
+     "width": 420,
+     "height": 236
+    },
+    {
+     "src": "site-assets/work-host-production-840.webp",
+     "width": 840,
+     "height": 472
+    }
+   ]
   },
   {
-   "id": "khoonta",
-   "title": "KHOONTA",
-   "subtitle": "Film PR campaign",
-   "category": "PR strategy · Press outreach · Social",
+   "id": "host-influencer",
+   "title": "The influencer host",
+   "category": "AI podcast episode",
    "tags": [
-    "pr-branding"
+    "ai-podcast-production"
    ],
-   "video": ""
-  },
-  {
-   "id": "namish-taneja",
-   "title": "Namish Taneja Productions",
-   "subtitle": "",
-   "category": "ePR · Media outreach · Interviews",
-   "tags": [
-    "pr-branding"
-   ],
-   "video": ""
+   "group": "ai",
+   "href": "/ai-podcast",
+   "clip": "site-media/07-influencer-marketing.mp4",
+   "image": [
+    {
+     "src": "site-assets/work-host-influencer-420.webp",
+     "width": 420,
+     "height": 747
+    }
+   ]
   }
- ],
- "story": {
-  "heading": [
-   "More than",
-   "just",
-   "projects"
-  ],
-  "description": "Every project is a new story, a new challenge, and a new opportunity to create something meaningful.",
-  "principles": [
-   "Strategy",
-   "Creativity",
-   "Execution",
-   "Results"
-  ],
-  "note": [
-   "Good",
-   "stories",
-   "build",
-   "brands."
-  ],
-  "stats": [
-   {
-    "value": "25+",
-    "label": [
-     "Brands",
-     "& clients"
-    ]
-   },
-   {
-    "value": "50+",
-    "label": [
-     "Campaigns",
-     "delivered"
-    ]
-   },
-   {
-    "value": "5M+",
-    "label": [
-     "People",
-     "reached"
-    ]
-   }
-  ]
- },
- "clients": {
-  "heading": [
-   "Some of our",
-   "clients"
-  ],
-  "note": [
-   "Trusted by",
-   "visionaries"
-  ],
-  "more": "And many more",
-  "items": [
-   {
-    "id": "lodha",
-    "name": "Lodha"
-   },
-   {
-    "id": "aerobott",
-    "name": "Aerobott"
-   },
-   {
-    "id": "sunblond",
-    "name": "Sunblond"
-   },
-   {
-    "id": "home-mentors",
-    "name": "Home Mentors"
-   },
-   {
-    "id": "chemist-king",
-    "name": "Chemist King Pharma"
-   },
-   {
-    "id": "bliss",
-    "name": "Bliss Salon"
-   },
-   {
-    "id": "maarrich",
-    "name": "Maarrich"
-   },
-   {
-    "id": "lavaste",
-    "name": "Lavaste"
-   },
-   {
-    "id": "jay",
-    "name": "Jay Bhattacharya"
-   },
-   {
-    "id": "mini",
-    "name": "Mini Films"
-   },
-   {
-    "id": "zouq",
-    "name": "Zouq"
-   },
-   {
-    "id": "dom",
-    "name": "DOM Productions"
-   }
-  ]
- },
- "closing": {
-  "heading": [
-   "Let’s create",
-   "the next success story"
-  ],
-  "description": "Have a project in mind? Let’s turn your ideas into impactful results.",
-  "button": "Start a project",
-  "note": [
-   "Same",
-   "team",
-   "bigger",
-   "stories"
-  ]
- },
- "footerNote": [
-  "Different perspective",
-  "a brighter tomorrow"
  ]
 }

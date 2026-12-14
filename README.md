@@ -1,44 +1,35 @@
-# INU Media — the original production site
+# INU Media website
 
-Production: https://inuxsynapsis.vercel.app/
-Project: F:\INU media\inu-cinematic
-GitHub: https://github.com/Dhananjay-cell-debug/inu.git
-Preview: http://localhost:3300
-
-This is the only active site project. Home, Services and Portfolio match the production baseline (verified 12 September 2026). The earlier Framer mirrors and alternate designs have been removed to Windows Recycle Bin.
+Live: https://inuxsynapsis.vercel.app (Vercel publishes `main`). Local preview: http://localhost:3300
 
 ## Workflow
 
-Run `npm run build`, `npm run check`, then `npm start`. Rebuild and reload after source changes. No HMR. Vercel publishes `dist/`; `site/` is the local preview output. Both are generated. Do not edit either by hand.
+`npm run build`, `npm run check`, then `npm start`. No hot reload: rebuild, then refresh.
+`dist/` (Vercel) and `site/` (preview) are generated. Never edit them by hand.
 
-## Source map
+To put the same build into the local WordPress, run `SYNC WEBSITE TO WORDPRESS.ps1` in the folder above.
 
-| Page / behavior | Authored source | Builder |
-| --- | --- | --- |
-| Home and shared shell | src/home/content.json, template.html, cinematic.css, responsive.css, experience.js | build/render-home.js |
-| About | src/about/content.json, template.html, about.css, experience.js | build/render-about.js |
-| Services | src/services/ | build/render-services.js |
-| Portfolio | src/portfolio/ | build/render-portfolio.js |
-| Let's talk / contact | src/talk/contact-content.json, contact-template.html, contact.css, contact.js, experience.js | build/render-contact.js |
-| Privacy | src/privacy/ | build/render-privacy.js |
-| Post-footer reveals | src/talk/end-reveal.css, src/contact-assets.json | build/render-endings.js |
-| Shared atmosphere / consent | src/home/atmosphere.css, atmosphere.js, partials/ | included by page builders |
-| Contact delivery | api/contact.js | Vercel function |
+## Where things are
 
-About is built and live at `/about`; see `ABOUT.md`. Its reserved end image is now in use, and every page's navigation points About at that route.
+| What | File |
+| --- | --- |
+| Words of every page, menu, numbers, clients | `src/site/content.json` |
+| The ten services (text, what each includes, order, host clip) | `src/services/content.json` |
+| The work (59 pieces: title, line, services, gallery group, link, clip) | `src/portfolio/content.json` |
+| Contact details, form choices, questions | `src/talk/contact-content.json` |
+| Privacy text | `src/privacy/content.json` |
+| Page builder, header and footer | `build/render-site.js`, `src/site/shell.html` |
+| How a service, a work card and a row are drawn | `lib/catalog.js`, `lib/templates.js` |
+| Design | `src/site/base.css`, `src/site/pages.css`, `src/site/atmosphere.css` |
+| Behaviour (clips, rows, viewer, filters, menu) | `src/site/pages.js`, `src/site/shell.js` |
+| Pictures and clips | `src/site/assets/`, `src/site/media/` |
+| Enquiry delivery | `api/contact.js` |
 
-## Assets
+A piece of work shows in the Portfolio row of every service in its `tags`; the first tag is its main one.
+`group` puts it on a Gallery wall. The WordPress plugin `inu-media-catalog` mirrors `lib/catalog.js` in PHP and
+reads the templates from `catalog.json`: change both together.
 
-Original references stay in the parent workspace under `chatgpt inu design`. About uses the nine supplied 4K plates in `INU_Media_6_Pages_4K/about/inu_media_assets_4k`, exported by `build/prepare-about-assets.py`. `build/prepare-contact-assets.py` exports responsive WebP variants without recoloring or upscaling. Hero background is available at 3840 pixels; five named end images keep their original resolution. `src/contact-assets/` and its JSON manifest are deployable source. Eight other user-provided creatives are included in the contact gallery.
+Type: Playfair Display (headings, italic for the orange line) and Archivo (text). INU does not want a marker or brush face.
 
-The hero uses the supplied room, listener, speaker, and device. The cans intrinsic to the people are connected with a responsive SVG path. Attachment coordinates live in `src/talk/contact.js`; actors and string share a single scene coordinate system. The wall lettering is intrinsic to the supplied background. All form, section, FAQ and navigation text stays HTML.
-
-## Contact details
-
-Office and phone numbers come from page 57 of `INU_Media_KHOONTA_Movie_PR_Proposal.pdf`: 311 Kuber Complex, Andheri West, Mumbai 400053; +91 91291 20707 / +91 88501 05379. The user approved `hello@inumedia.com` provisionally on 12 September 2026 and will confirm with the business later.
-
-Vercel has no mail environment variables configured (checked 12 September 2026). The form therefore prepares a complete email draft and lets the visitor open it in their email app to send. Set `deliveryMode` to `api` in contact-content.json only after configuring `RESEND_API_KEY`, `CONTACT_TO`, and `CONTACT_FROM` in Vercel. API errors retain the brief and link to email. Never send a real test enquiry without authorization.
-
-## Validation and cleanup
-
-The task checklist is in `../WORK-TRACKER.md`. QA artifacts are in `qa/contact/` (ignored by Git). Legacy removal targets are explicitly recorded in `build/cleanup-legacy.ps1`. Deleted folders/files are recoverable from Windows Recycle Bin; Git history retains committed legacy sources. Do not restore alternate projects into the workspace.
+The enquiry form prepares an email draft until `RESEND_API_KEY`, `CONTACT_TO` and `CONTACT_FROM` exist in Vercel and
+`deliveryMode` is `api`. The ten host clips play muted: the words they speak were invented by the video tool.
