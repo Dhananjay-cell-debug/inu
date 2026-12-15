@@ -140,46 +140,38 @@
   "episode": "site-media/episode-ai-podcast.mp4"
  },
  "hero": {
-  "clip": "site-media/hero.mp4",
+  "clip": "site-media/home-film.webm",
   "image": [
    {
-    "src": "site-assets/hero-800.webp",
-    "width": 800,
-    "height": 450
+    "src": "site-assets/home-film-960.webp",
+    "width": 960,
+    "height": 540
    },
    {
-    "src": "site-assets/hero-1280.webp",
-    "width": 1280,
-    "height": 720
-   }
-  ]
- },
- "showreel": {
-  "clip": "site-media/showreel.mp4",
-  "image": [
-   {
-    "src": "site-assets/showreel-640.webp",
-    "width": 640,
-    "height": 360
+    "src": "site-assets/home-film-1600.webp",
+    "width": 1600,
+    "height": 900
    },
    {
-    "src": "site-assets/showreel-1280.webp",
-    "width": 1280,
-    "height": 720
+    "src": "site-assets/home-film-1920.webp",
+    "width": 1920,
+    "height": 1080
    }
-  ]
+  ],
+  "phone": "site-media/home-film-phone.webm"
  },
  "masked-five": {
+  "clip": "site-media/masked-five.mp4",
   "image": [
    {
     "src": "site-assets/masked-five-720.webp",
     "width": 720,
-    "height": 360
+    "height": 380
    },
    {
     "src": "site-assets/masked-five-1280.webp",
     "width": 1280,
-    "height": 640
+    "height": 676
    }
   ]
  },
@@ -197,156 +189,283 @@
    }
   ]
  },
- "logo-bigivomusic": {
+ "logo-wadandevelopments": {
   "image": [
    {
-    "src": "site-assets/logo-bigivomusic-150.webp",
-    "width": 150,
-    "height": 150
+    "src": "site-assets/plate-wadandevelopments-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-wadandevelopments-480.webp",
+    "width": 480,
+    "height": 320
    }
   ]
  },
- "logo-ditas.delhi": {
+ "logo-aerobott_drone": {
   "image": [
    {
-    "src": "site-assets/logo-ditas.delhi-150.webp",
-    "width": 150,
-    "height": 150
+    "src": "site-assets/plate-aerobott_drone-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-aerobott_drone-480.webp",
+    "width": 480,
+    "height": 320
    }
   ]
  },
- "logo-etnica_official": {
+ "logo-activehrd": {
   "image": [
    {
-    "src": "site-assets/logo-etnica_official-150.webp",
-    "width": 150,
-    "height": 150
+    "src": "site-assets/plate-activehrd-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-activehrd-480.webp",
+    "width": 480,
+    "height": 320
    }
   ]
  },
- "logo-hexagonadvisorydxb": {
+ "logo-mentorrmaven": {
   "image": [
    {
-    "src": "site-assets/logo-hexagonadvisorydxb-150.webp",
-    "width": 150,
-    "height": 150
-   }
-  ]
- },
- "logo-kontent__wala": {
-  "image": [
+    "src": "site-assets/plate-mentorrmaven-240.webp",
+    "width": 240,
+    "height": 160
+   },
    {
-    "src": "site-assets/logo-kontent__wala-150.webp",
-    "width": 150,
-    "height": 150
-   }
-  ]
- },
- "logo-masterdeepakhairexpert": {
-  "image": [
-   {
-    "src": "site-assets/logo-masterdeepakhairexpert-150.webp",
-    "width": 150,
-    "height": 150
-   }
-  ]
- },
- "logo-minarafilm": {
-  "image": [
-   {
-    "src": "site-assets/logo-minarafilm-150.webp",
-    "width": 150,
-    "height": 150
-   }
-  ]
- },
- "logo-minifilmsofficial": {
-  "image": [
-   {
-    "src": "site-assets/logo-minifilmsofficial-150.webp",
-    "width": 150,
-    "height": 150
-   }
-  ]
- },
- "logo-nirmooha": {
-  "image": [
-   {
-    "src": "site-assets/logo-nirmooha-150.webp",
-    "width": 150,
-    "height": 150
+    "src": "site-assets/plate-mentorrmaven-480.webp",
+    "width": 480,
+    "height": 320
    }
   ]
  },
  "logo-onixrenewable": {
   "image": [
    {
-    "src": "site-assets/logo-onixrenewable-150.webp",
-    "width": 150,
-    "height": 150
-   }
-  ]
- },
- "logo-popconme": {
-  "image": [
+    "src": "site-assets/plate-onixrenewable-240.webp",
+    "width": 240,
+    "height": 160
+   },
    {
-    "src": "site-assets/logo-popconme-150.webp",
-    "width": 150,
-    "height": 150
-   }
-  ]
- },
- "logo-progovindaindia": {
-  "image": [
-   {
-    "src": "site-assets/logo-progovindaindia-150.webp",
-    "width": 150,
-    "height": 150
+    "src": "site-assets/plate-onixrenewable-480.webp",
+    "width": 480,
+    "height": 320
    }
   ]
  },
  "logo-rustomjee_spaces": {
   "image": [
    {
-    "src": "site-assets/logo-rustomjee_spaces-150.webp",
-    "width": 150,
-    "height": 150
+    "src": "site-assets/plate-rustomjee_spaces-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-rustomjee_spaces-480.webp",
+    "width": 480,
+    "height": 320
+   }
+  ]
+ },
+ "logo-nirmooha": {
+  "image": [
+   {
+    "src": "site-assets/plate-nirmooha-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-nirmooha-480.webp",
+    "width": 480,
+    "height": 320
+   }
+  ]
+ },
+ "logo-bigivomusic": {
+  "image": [
+   {
+    "src": "site-assets/plate-bigivomusic-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-bigivomusic-480.webp",
+    "width": 480,
+    "height": 320
+   }
+  ]
+ },
+ "logo-ditas.delhi": {
+  "image": [
+   {
+    "src": "site-assets/plate-ditas.delhi-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-ditas.delhi-480.webp",
+    "width": 480,
+    "height": 320
+   }
+  ]
+ },
+ "logo-etnica_official": {
+  "image": [
+   {
+    "src": "site-assets/plate-etnica_official-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-etnica_official-480.webp",
+    "width": 480,
+    "height": 320
+   }
+  ]
+ },
+ "logo-hexagonadvisorydxb": {
+  "image": [
+   {
+    "src": "site-assets/plate-hexagonadvisorydxb-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-hexagonadvisorydxb-480.webp",
+    "width": 480,
+    "height": 320
+   }
+  ]
+ },
+ "logo-kontent__wala": {
+  "image": [
+   {
+    "src": "site-assets/plate-kontent__wala-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-kontent__wala-480.webp",
+    "width": 480,
+    "height": 320
+   }
+  ]
+ },
+ "logo-masterdeepakhairexpert": {
+  "image": [
+   {
+    "src": "site-assets/plate-masterdeepakhairexpert-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-masterdeepakhairexpert-480.webp",
+    "width": 480,
+    "height": 320
+   }
+  ]
+ },
+ "logo-minarafilm": {
+  "image": [
+   {
+    "src": "site-assets/plate-minarafilm-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-minarafilm-480.webp",
+    "width": 480,
+    "height": 320
+   }
+  ]
+ },
+ "logo-minifilmsofficial": {
+  "image": [
+   {
+    "src": "site-assets/plate-minifilmsofficial-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-minifilmsofficial-480.webp",
+    "width": 480,
+    "height": 320
+   }
+  ]
+ },
+ "logo-popconme": {
+  "image": [
+   {
+    "src": "site-assets/plate-popconme-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-popconme-480.webp",
+    "width": 480,
+    "height": 320
+   }
+  ]
+ },
+ "logo-progovindaindia": {
+  "image": [
+   {
+    "src": "site-assets/plate-progovindaindia-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-progovindaindia-480.webp",
+    "width": 480,
+    "height": 320
    }
   ]
  },
  "logo-saurasyateas": {
   "image": [
    {
-    "src": "site-assets/logo-saurasyateas-150.webp",
-    "width": 150,
-    "height": 150
-   }
-  ]
- },
- "logo-sonalijain_fashion": {
-  "image": [
+    "src": "site-assets/plate-saurasyateas-240.webp",
+    "width": 240,
+    "height": 160
+   },
    {
-    "src": "site-assets/logo-sonalijain_fashion-150.webp",
-    "width": 150,
-    "height": 150
+    "src": "site-assets/plate-saurasyateas-480.webp",
+    "width": 480,
+    "height": 320
    }
   ]
  },
  "logo-thaneskyrisers": {
   "image": [
    {
-    "src": "site-assets/logo-thaneskyrisers-150.webp",
-    "width": 150,
-    "height": 150
+    "src": "site-assets/plate-thaneskyrisers-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-thaneskyrisers-480.webp",
+    "width": 480,
+    "height": 320
    }
   ]
  },
  "logo-thebridalstorybyjito": {
   "image": [
    {
-    "src": "site-assets/logo-thebridalstorybyjito-150.webp",
-    "width": 150,
-    "height": 150
+    "src": "site-assets/plate-thebridalstorybyjito-240.webp",
+    "width": 240,
+    "height": 160
+   },
+   {
+    "src": "site-assets/plate-thebridalstorybyjito-480.webp",
+    "width": 480,
+    "height": 320
    }
   ]
  }

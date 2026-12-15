@@ -11,27 +11,27 @@
     "offerings": [
      {
       "name": "Logo & Brand Identity",
-      "line": ""
+      "line": "Logo design, brand identity, and visual branding"
      },
      {
       "name": "Social Media Creatives",
-      "line": ""
+      "line": "Ad creatives and digital creatives"
      },
      {
       "name": "Brochures, Packs & Catalogues",
-      "line": ""
+      "line": "Brochures, Flyers, Catalogues"
      },
      {
       "name": "Packaging Design",
-      "line": ""
+      "line": "Packaging & Product Design"
      },
      {
       "name": "Motion Graphics",
-      "line": ""
+      "line": "Motion Graphics & Illustrations"
      },
      {
       "name": "UI/UX Design",
-      "line": ""
+      "line": "Digital experiences that stay memorable"
      }
     ],
     "work": [],
@@ -48,6 +48,15 @@
      ],
      "description": "Beautiful, meaningful design that communicates your brand’s identity.",
      "meta": ""
+    },
+    "focus": "Logo design, brand identity, ad creatives, storytelling, and visual branding.",
+    "guide": {
+     "name": "Lyra Designer",
+     "role": "The Creative Mind",
+     "line": "Every brand has a soul — design is how we make it visible.",
+     "traits": "Emotional intelligence, aesthetic sense, expressive vocabulary",
+     "voice": "Soft, imaginative, thoughtful, excited when talking visuals",
+     "series": "Design Dialogues"
     }
    },
    {
@@ -56,39 +65,39 @@
     "host": "production-vfx",
     "shape": "wide",
     "tagline": "Bringing imagination to life with cinematic production and advanced visual effects.",
-    "summary": "We provide high-quality production solutions for films, ads, music videos, and digital content, and bring imagination to life with cutting-edge visual effects that elevate storytelling and create unforgettable experiences.",
+    "summary": "We provide high-quality production solutions for films, ads, music videos, and digital content. We bring imagination to life with cutting-edge Visual Effects that elevate storytelling and create unforgettable experiences.",
     "offerings": [
      {
       "name": "Ad Films & TVCs",
-      "line": ""
+      "line": "Video shoot, editing, and post-production for digital and TVC formats"
      },
      {
       "name": "Music Videos",
-      "line": ""
+      "line": "Music Video & Commercial Shoots"
      },
      {
       "name": "Corporate & Brand Films",
-      "line": ""
+      "line": "Video shoots, editing, motion graphics, animation, and post-production"
      },
      {
       "name": "Event Shoots",
-      "line": ""
+      "line": "Event Coverage & Live Productions"
      },
      {
       "name": "Editing & Color Grading",
-      "line": ""
+      "line": "Editing, Color Grading, VFX, Sound Design"
      },
      {
       "name": "3D Animation & CGI",
-      "line": ""
+      "line": "CGI (Computer Generated Imagery), 3D Modeling & Animation"
      },
      {
       "name": "Chroma, Motion Tracking, Compositing",
-      "line": ""
+      "line": "Green Screen & Chroma Removal, Motion Tracking & Compositing"
      },
      {
       "name": "VFX for films & digital campaigns",
-      "line": ""
+      "line": "Visual Enhancements for Ads, Films & Music Videos. Special Effects for Digital Campaigns"
      }
     ],
     "work": [],
@@ -105,6 +114,29 @@
      ],
      "description": "Bringing imagination to life with cinematic production and advanced visual effects.",
      "meta": ""
+    },
+    "stages": [
+     [
+      "Pre-Production",
+      "Script, Storyboard, Casting"
+     ],
+     [
+      "Production",
+      "Shooting, Direction, Equipment, Crew"
+     ],
+     [
+      "Post-Production",
+      "Editing, Color Grading, VFX, Sound Design"
+     ]
+    ],
+    "focus": "Video shoot, editing, post-production, visual effects, and storytelling for digital and TVC formats.",
+    "guide": {
+     "name": "Zen Pixel",
+     "role": "The VFX Creator",
+     "line": "We don’t just enhance reality — we redesign it frame by frame.",
+     "traits": "Precise, confident, technical, calm under pressure",
+     "voice": "Cinematic, deep, smooth, slightly futuristic",
+     "series": "VFX Uncovered"
     }
    },
    {
@@ -117,11 +149,11 @@
     "offerings": [
      {
       "name": "Corporate Websites",
-      "line": ""
+      "line": "Corporate & Portfolio Websites"
      },
      {
       "name": "Portfolio Sites",
-      "line": ""
+      "line": "Functional, aesthetic, and user-focused"
      },
      {
       "name": "E-commerce Stores",
@@ -129,19 +161,19 @@
      },
      {
       "name": "Landing Pages",
-      "line": ""
+      "line": "Landing Pages & Funnels"
      },
      {
       "name": "Web Apps & Dashboards",
-      "line": ""
+      "line": "Web Applications & Dashboards"
      },
      {
       "name": "SEO-Integrated Builds",
-      "line": ""
+      "line": "SEO-friendly Development"
      },
      {
       "name": "Maintenance & Optimizations",
-      "line": ""
+      "line": "Ongoing Maintenance & Optimization"
      }
     ],
     "work": [],
@@ -155,6 +187,14 @@
      ],
      "description": "Designed for speed, engagement, and seamless user experience.",
      "meta": ""
+    },
+    "guide": {
+     "name": "Kai Webster",
+     "role": "The Web Architect",
+     "line": "A website shouldn’t just look good — it should feel effortless.",
+     "traits": "Logical, curious, problem-solving mind",
+     "voice": "Intelligent, structured, clean, simple explanations",
+     "series": "Web Talks with Kai"
     }
    },
    {
@@ -167,19 +207,19 @@
     "offerings": [
      {
       "name": "Social Media Strategy",
-      "line": ""
+      "line": "Social Media Strategy & Management"
      },
      {
       "name": "Content Calendars",
-      "line": ""
+      "line": "Content creation: reels, carousels, stories"
      },
      {
       "name": "YouTube/Instagram Optimization",
-      "line": ""
+      "line": "Instagram Reels, YouTube Shorts"
      },
      {
       "name": "SEO",
-      "line": ""
+      "line": "Search Engine Optimization"
      },
      {
       "name": "SEM",
@@ -187,11 +227,15 @@
      },
      {
       "name": "Email Automation",
-      "line": ""
+      "line": "Email Marketing & Automation"
+     },
+     {
+      "name": "Content Marketing",
+      "line": "Engaging content that builds digital presence"
      },
      {
       "name": "Analytics",
-      "line": ""
+      "line": "Analytics & Reporting"
      }
     ],
     "work": [],
@@ -208,6 +252,15 @@
      ],
      "description": "Creating a strong digital presence that drives conversation and conversion.",
      "meta": ""
+    },
+    "focus": "Social media strategy, content creation (reels, carousels, stories), campaign management across Instagram, Facebook, YouTube, Google & LinkedIn.",
+    "guide": {
+     "name": "Aria Social",
+     "role": "The Digital Trendsetter",
+     "line": "Engagement isn’t a number — it’s a conversation waiting to ignite.",
+     "traits": "Creative, flexible, talkative, always aware of trends",
+     "voice": "Energetic, expressive, youthful, social-friendly",
+     "series": "Social Sparks with Aria"
     }
    },
    {
@@ -220,31 +273,35 @@
     "offerings": [
      {
       "name": "Meta Ads",
-      "line": ""
+      "line": "Social Media Ads (Meta, LinkedIn, TikTok, etc.)"
      },
      {
       "name": "Google Ads",
-      "line": ""
+      "line": "ROI-focused campaigns across Meta, Google, and more"
      },
      {
       "name": "Lead Generation",
-      "line": ""
+      "line": "App Install & Lead Generation Campaigns"
      },
      {
       "name": "Retargeting",
-      "line": ""
+      "line": "Retargeting Campaigns"
      },
      {
       "name": "PPC Management",
-      "line": ""
+      "line": "PPC (Pay-Per-Click) Campaigns"
      },
      {
       "name": "Funnel Optimization",
-      "line": ""
+      "line": "Multi-platform funnels"
      },
      {
-      "name": "Conversion Rate Optimization",
-      "line": ""
+      "name": "Conversion Rate Optimization (CRO)",
+      "line": "Measurable campaigns tailored for growth and conversions"
+     },
+     {
+      "name": "Affiliate Marketing",
+      "line": "Lead generation, conversions & sales"
      }
     ],
     "work": [],
@@ -261,6 +318,15 @@
      ],
      "description": "ROI-focused campaigns that scale brands.",
      "meta": ""
+    },
+    "focus": "ROI-driven ad campaigns focused on lead generation, conversions & sales.",
+    "guide": {
+     "name": "Max Converta",
+     "role": "The Performance Pro",
+     "line": "Every click has a story — and I turn it into profit.",
+     "traits": "Competitive, numbers-obsessed, fast thinker",
+     "voice": "Direct, confident, analytical",
+     "series": "ROI breakdown episodes"
     }
    },
    {
@@ -273,27 +339,27 @@
     "offerings": [
      {
       "name": "Press Releases",
-      "line": ""
+      "line": "Press Releases & Media Coverage"
      },
      {
       "name": "Artist PR",
-      "line": ""
+      "line": "Celebrity & Artist PR"
      },
      {
       "name": "Media Tie-ups",
-      "line": ""
+      "line": "Media Relations & Tie-ups"
      },
      {
       "name": "Crisis Management",
-      "line": ""
+      "line": "Crisis Communication"
      },
      {
       "name": "Corporate Reputation Building",
-      "line": ""
+      "line": "Corporate Reputation Management"
      },
      {
       "name": "Digital PR",
-      "line": ""
+      "line": "Online and Offline PR Campaigns"
      }
     ],
     "work": [],
@@ -310,6 +376,15 @@
      ],
      "description": "Building trust and reputation through strategic placements.",
      "meta": ""
+    },
+    "focus": "Press releases, media coverage, blog placements, and reputation building through editorial networks.",
+    "guide": {
+     "name": "Rhea Pressman",
+     "role": "The Media Strategist",
+     "line": "Reputation isn’t built overnight — but it can be lost in seconds.",
+     "traits": "Professional, strategic, diplomatic",
+     "voice": "Calm, polished, articulate",
+     "series": "PR Pulse"
     }
    },
    {
@@ -322,23 +397,27 @@
     "offerings": [
      {
       "name": "Campaign Concept & Execution",
-      "line": ""
+      "line": "Campaign Strategy & Execution"
      },
      {
       "name": "Influencer Mapping",
-      "line": "Macro, micro and nano influencers"
+      "line": "Macro, Micro & Nano Influencer Tie-ups"
      },
      {
       "name": "Celebrity Tie-ups",
-      "line": ""
+      "line": "Celebrity Endorsements"
+     },
+     {
+      "name": "Platform Campaigns",
+      "line": "Instagram, YouTube, and TikTok Campaigns"
      },
      {
       "name": "Long-term Partnerships",
-      "line": ""
+      "line": "Long-term Influencer Partnerships"
      },
      {
       "name": "Performance Reports",
-      "line": ""
+      "line": "Performance Tracking & Reports"
      }
     ],
     "work": [],
@@ -355,6 +434,15 @@
      ],
      "description": "Authentic voices amplify your brand.",
      "meta": ""
+    },
+    "focus": "Strategic collaboration with macro, micro, and nano influencers across niches and platforms.",
+    "guide": {
+     "name": "Influenza Prime",
+     "role": "The Influencer Queen",
+     "line": "Authenticity is the new influence — and I bring both.",
+     "traits": "Fun, bold, witty, social",
+     "voice": "Fast-paced, confident, charismatic",
+     "series": "The Creator Circuit"
     }
    },
    {
@@ -367,23 +455,27 @@
     "offerings": [
      {
       "name": "ATL + BTL Campaigns",
-      "line": "Above the line and below the line"
+      "line": "ATL (Above The Line) & BTL (Below The Line) Campaigns"
      },
      {
       "name": "Product Launches",
-      "line": ""
+      "line": "Product & Service Launch Campaigns"
      },
      {
       "name": "OOH & Outdoor Ads",
-      "line": "Billboards and transit ads"
+      "line": "Outdoor Media (OOH, Billboards, Transit Ads)"
      },
      {
       "name": "Activations",
-      "line": ""
+      "line": "Brand Activations & Experience Marketing"
      },
      {
       "name": "Event Promotions",
-      "line": ""
+      "line": "Celebrity & Event Promotions"
+     },
+     {
+      "name": "Brand Identity Development",
+      "line": "Logo design, brand strategy, ad films, storytelling visuals"
      }
     ],
     "work": [],
@@ -397,6 +489,15 @@
      ],
      "description": "Brand visibility that creates long-term recall.",
      "meta": ""
+    },
+    "focus": "Logo design, brand strategy, ad films, storytelling visuals.",
+    "guide": {
+     "name": "Brandor Knight",
+     "role": "The Brand Warrior",
+     "line": "Brands aren’t built by chance — they’re built by relentless vision.",
+     "traits": "Strategic, ambitious, brand-driven thinker",
+     "voice": "Bold, powerful, commanding",
+     "series": "Outdoor campaign explainers"
     }
    },
    {
@@ -409,23 +510,27 @@
     "offerings": [
      {
       "name": "IMDb Profiles",
-      "line": ""
+      "line": "Verified & Optimized IMDB Profiles"
      },
      {
       "name": "Wikipedia Page Setup",
-      "line": ""
+      "line": "Wikipedia Page Creation & Management"
      },
      {
       "name": "Google Knowledge Panel",
-      "line": ""
+      "line": "Google Knowledge Panel & Reviews Boosting"
      },
      {
       "name": "Twitter/X Growth",
-      "line": ""
+      "line": "Twitter (X) Growth & Engagement"
      },
      {
-      "name": "Online Reputation Management",
-      "line": ""
+      "name": "Online Reputation Management (ORM)",
+      "line": "Monitoring, managing online reviews and brand perception"
+     },
+     {
+      "name": "Media Profiling",
+      "line": "Celebrity/Brand Media Profiling"
      }
     ],
     "work": [],
@@ -439,6 +544,15 @@
      ],
      "description": "Building authoritative digital presence.",
      "meta": ""
+    },
+    "focus": "Handling online reviews, ratings, brand mentions, and audience sentiment.",
+    "guide": {
+     "name": "Metastream",
+     "role": "The Reputation Guardian",
+     "line": "Your online reputation is your digital truth — I ensure it stays protected.",
+     "traits": "Accurate, factual, honest, trustworthy",
+     "voice": "Neutral, robotic-human hybrid, calm",
+     "series": "Google knowledge panel series"
     }
    },
    {
@@ -451,27 +565,27 @@
     "offerings": [
      {
       "name": "AI-generated podcast videos",
-      "line": ""
+      "line": "AI hosts, ideation, and visual podcast setups"
      },
      {
       "name": "Scriptwriting",
-      "line": ""
+      "line": "Designed for maximum audience engagement"
      },
      {
       "name": "Avatar-based hosting",
-      "line": ""
+      "line": "AI Avatar Creation / Voice AI"
      },
      {
       "name": "Topic research",
-      "line": ""
+      "line": "Ideation & Topic Research"
      },
      {
       "name": "Distribution strategy",
-      "line": ""
+      "line": "Distribution Across Platforms"
      },
      {
       "name": "Short-format clips",
-      "line": "For Instagram, YouTube Shorts and Reels"
+      "line": "For Instagram, YouTube Shorts & Reels"
      }
     ],
     "work": [],
@@ -485,6 +599,14 @@
      ],
      "description": "Your voice. Our AI-powered storytelling.",
      "meta": ""
+    },
+    "guide": {
+     "name": "Aarav Vox",
+     "role": "The Main Host",
+     "line": "Welcome to INU Media — where ideas move, stories breathe, and brands evolve.",
+     "traits": "Confident, articulate, trustworthy, friendly with subtle humor",
+     "voice": "Warm, calm, intelligent, news-anchor meets podcast-host vibe",
+     "series": "Brand announcements"
     }
    }
   ]

@@ -1,16 +1,14 @@
-/* What the pages do: silent looping clips, the sideways rows, the big viewer,
-   the showreel, the gallery filters and the portfolio's sticky index. */
+/* What the pages do: silent looping clips, the sideways rows, the viewer for
+   the podcast hosts, the gallery filters and the portfolio's sticky index. */
 (() => {
   'use strict';
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const saveData = Boolean(navigator.connection?.saveData);
-  const soundtrack = document.querySelector('#soundtrack');
   const lock = on => dispatchEvent(new CustomEvent('inu:lock', { detail: on }));
 
-  /* The score steps aside while a film with its own sound is playing. */
-  let scoreWasOn = false;
-  const holdScore = () => { if (soundtrack && !soundtrack.paused) { scoreWasOn = true; soundtrack.pause(); } };
-  const resumeScore = () => { if (scoreWasOn) { scoreWasOn = false; soundtrack.play().catch(() => {}); } };
+  /* Every clip is a WebM with an .mp4 twin for browsers that cannot play it. */
+  const webm = document.createElement('video').canPlayType('video/webm; codecs="vp9"');
+  const clipSource = url => webm ? url : url.replace(/\.webm$/, '.mp4');
 
   /* ---- clips: fetched when they come near, playing only while in view ---- */
   const makeClip = host => {
@@ -19,7 +17,7 @@
     video.muted = true; video.loop = true; video.playsInline = true; video.preload = 'auto';
     video.setAttribute('aria-hidden', 'true'); video.tabIndex = -1;
     video.addEventListener('playing', () => video.classList.add('is-on'));
-    video.src = host.dataset.clip;
+    video.src = clipSource(innerWidth <= 700 && host.dataset.clipPhone || host.dataset.clip);
     art.querySelector('img').after(video);
     return video;
   };
@@ -78,7 +76,7 @@
     stage.replaceChildren();
     if (d.episode || d.clip) {
       const v = document.createElement('video');
-      Object.assign(v, { src: d.episode || d.clip, poster: d.full, loop: true, muted: true, playsInline: true, controls: true });
+      Object.assign(v, { src: clipSource(d.episode || d.clip), poster: d.full, loop: true, muted: true, playsInline: true, controls: true });
       v.setAttribute('controlslist', 'nodownload noremoteplayback'); v.disablePictureInPicture = true;
       stage.append(v); v.play().catch(() => {});
     } else {
@@ -110,19 +108,6 @@
     e.preventDefault();
     if (!viewer) build();
     cards = visibleCards(card); lock(true); viewer.showModal(); show(cards.indexOf(card));
-  });
-
-  /* ---- the showreel, with its own sound ---- */
-  document.querySelectorAll('[data-player]').forEach(player => {
-    const video = player.querySelector('video'), play = player.querySelector('.player__play');
-    play.addEventListener('click', () => {
-      if (!video.src) video.src = video.dataset.src;
-      video.controls = true; holdScore(); video.play().catch(() => {});
-    });
-    video.addEventListener('play', () => { player.classList.add('is-playing'); holdScore(); });
-    video.addEventListener('pause', () => { if (!video.seeking) resumeScore(); });
-    video.addEventListener('ended', () => { player.classList.remove('is-playing'); video.controls = false; video.load(); });
-    new IntersectionObserver(([e]) => { if (!e.isIntersecting) video.pause(); }).observe(player);
   });
 
   /* ---- picture walls: every row ends flush, however the shapes fall ---- */
@@ -161,14 +146,29 @@
   };
   document.querySelectorAll('.wall__grid').forEach(grid => { let was = 0; new ResizeObserver(() => { if (grid.clientWidth !== was) { was = grid.clientWidth; fit(grid); } }).observe(grid); });
 
-  /* ---- gallery filters ---- */
-  document.querySelectorAll('[data-wall]').forEach(wall => wall.addEventListener('click', e => {
-    const button = e.target.closest('[data-filter]');
-    if (!button) return;
-    wall.querySelectorAll('[data-filter]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
-    wall.querySelectorAll('.wall__grid [data-group]').forEach(card => { card.hidden = Boolean(button.dataset.filter) && card.dataset.group !== button.dataset.filter; });
-    fit(wall.querySelector('.wall__grid'));
-  }));
+  /* ---- gallery: filters, and a screenful at a time ---- */
+  document.querySelectorAll('[data-wall]').forEach(wall => {
+    const grid = wall.querySelector('.wall__grid'), more = wall.querySelector('[data-more]'), STEP = innerWidth <= 700 ? 14 : 24;
+    let group = '', room = STEP;
+    const draw = () => {
+      let n = 0;
+      for (const card of grid.children) { const fits = !group || card.dataset.group === group; card.hidden = !fits || n >= room; if (fits) n++; }
+      more.hidden = n <= room;
+      if (grid.clientWidth) fit(grid);
+    };
+    wall.addEventListener('click', e => {
+      const button = e.target.closest('[data-filter]');
+      if (button) {
+        group = button.dataset.filter; room = STEP;
+        wall.querySelectorAll('[data-filter]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+        draw();
+      } else if (e.target.closest('[data-more]')) {
+        const next = [...grid.children].find(c => c.hidden && (!group || c.dataset.group === group));
+        room += STEP; draw(); next?.focus({ preventScroll: true });
+      }
+    });
+    draw();
+  });
 
   /* ---- services: wide blocks alternate sides ---- */
   document.querySelectorAll('.offer--wide').forEach((el, i) => el.classList.toggle('is-flipped', i % 2 === 1));
@@ -193,7 +193,7 @@
         if (!isIntersecting) continue;
         run.unobserve(target);
         const end = parseInt(target.textContent, 10), rest = target.textContent.replace(/^\d+/, ''), began = performance.now();
-        const tick = now => { const t = Math.min(1, (now - began) / 1300); target.textContent = Math.round(end * (1 - (1 - t) ** 3)) + rest; if (t < 1) requestAnimationFrame(tick); };
+        const tick = now => { const t = Math.min(1, (now - began) / 900); target.textContent = Math.ceil(end * (1 - (1 - t) ** 3)) + rest; if (t < 1) requestAnimationFrame(tick); };
         requestAnimationFrame(tick);
       }
     }, { threshold: .6 });

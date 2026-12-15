@@ -3,7 +3,7 @@
   "name": "INU Media",
   "url": "https://inuxsynapsis.vercel.app"
  },
- "music": {
+ "music": {"on": false, 
   "volume": 0.32
  },
  "navigation": [
@@ -126,15 +126,6 @@
    ],
    "button": "View All Services"
   },
-  "showreel": {
-   "title": [
-    "Our Work Speaks",
-    "in Frames"
-   ],
-   "line": "A curated reel showcasing our films, ads, campaigns, design, and VFX projects.",
-   "play": "Play the showreel",
-   "button": "See the portfolio"
-  },
   "brands": {
    "title": [
     "Brands That",
@@ -142,6 +133,21 @@
    ],
    "line": "Over 150+ clients across entertainment, corporate, fashion, tech, hospitality, and creator industries.",
    "button": "Meet our clients"
+  },
+  "work": {
+   "title": [
+    "Our Work Speaks",
+    "in Frames"
+   ],
+   "line": "A curated reel showcasing our films, ads, campaigns, design, and VFX projects.",
+   "button": "See the portfolio"
+  },
+  "characters": {
+   "title": [
+    "Meet the Characters",
+    "of INU Media"
+   ],
+   "button": "Hear them on the AI Podcast"
   }
  },
  "about": {
@@ -151,7 +157,8 @@
    "title": [
     "Where Creativity",
     "Meets Strategy"
-   ]
+   ],
+   "line": "We specialize in digital-first storytelling, high-performance campaigns, influencer collaboration, and production services tailored for today’s content-driven world."
   },
   "vision": [
    "INU Media is a Mumbai-based 360° creative, marketing, and production company helping brands grow through purposeful storytelling, integrated strategies, and high-quality content.",
@@ -191,19 +198,20 @@
    ],
    "line": "A passionate team of filmmakers, designers, marketers, strategists, editors, VFX artists, and communication experts working as one unit to build lasting brand stories.",
    "founder": "Sahil Kohli",
-   "role": "Founder"
+   "role": "Founder",
+   "lead": "The foundation of every great team is a direction that energizes, orients, and engages its members."
   },
   "masked": {
    "title": [
     "The Masked",
     "Five"
    ],
-   "line": "A symbolic team of forces representing our 360° agency.",
+   "line": "The Power of Five. A symbolic team of forces representing our 360° agency.",
    "items": [
     [
      "The Voice",
      "PR & Digital Marketing",
-     "Amplifies, connects, and makes the brand heard everywhere."
+     "The one who amplifies, connects, and makes the brand heard everywhere."
     ],
     [
      "The Strategist",
@@ -226,6 +234,20 @@
      "The bridge between brand and audience, turning influence into impact."
     ]
    ]
+  },
+  "why": {
+   "title": [
+    "Why",
+    "INU Media?"
+   ],
+   "line": "Known for blending creativity with performance, INU delivers tailored strategies to elevate brands across platforms.",
+   "items": [
+    "End-to-end services under one roof – from planning to production",
+    "In-house creative and production team with full editing, VFX, and campaign capability",
+    "Focus on viral content, audio trends, and influencer-led reach",
+    "Expertise in PR, digital reputation, and growth hacking",
+    "Data-driven insights, weekly performance tracking, and adaptive scaling"
+   ]
   }
  },
  "services": {
@@ -242,6 +264,43 @@
    "title": [
     "Why",
     "Choose Us"
+   ]
+  },
+  "intro": "A one-stop hub for creative, digital, and strategic services, offering end-to-end solutions that help brands, businesses, and individuals thrive in today’s competitive landscape.",
+  "more": {
+   "title": [
+    "Also Under",
+    "One Roof"
+   ],
+   "items": [
+    [
+     "Viral Promotions",
+     "Trend-based campaign strategies, reels, meme marketing, and moment marketing.",
+     "/services/promotion-branding"
+    ],
+    [
+     "Online Reputation Management (ORM)",
+     "Handling online reviews, ratings, brand mentions, and audience sentiment.",
+     "/services/media-marketing"
+    ],
+    [
+     "Strategy & Consulting",
+     "Custom campaign planning, go-to-market strategy, trend mapping, and funnel design.",
+     "/lets-talk"
+    ]
+   ]
+  },
+  "choose": {
+   "title": [
+    "Why Choose",
+    "INU Media?"
+   ],
+   "items": [
+    "End-to-end services under one roof – from creative planning to execution and analysis",
+    "In-house production and VFX capabilities for top-quality storytelling",
+    "Strong track record in viral marketing, trending audio, and influencer strategy",
+    "PR, media coverage, and ORM expertise to build long-term reputation",
+    "Weekly performance tracking and adaptive strategy based on real-time insights"
    ]
   }
  },
@@ -290,9 +349,18 @@
     ],
     [
      "vfx",
-     "Motion graphics & VFX"
+     "Motion graphics & VFX breakdowns"
+    ],
+    [
+     "events",
+     "Events & Backstage"
+    ],
+    [
+     "ai",
+     "AI Films"
     ]
-   ]
+   ],
+   "guide": "production-vfx"
   },
   "design": {
    "title": [
@@ -315,8 +383,21 @@
     [
      "ui-ux",
      "UI/UX"
+    ],
+    [
+     "festivals",
+     "Festivals"
+    ],
+    [
+     "press",
+     "Press"
     ]
-   ]
+   ],
+   "guide": "graphic-design-branding"
+  },
+  "instagram": {
+   "label": "See it all on Instagram",
+   "href": "https://www.instagram.com/inumedia.agency/"
   }
  },
  "clients": {
@@ -383,14 +464,12 @@
    [
     "Wadan Developments",
     "Real estate, Dubai",
-    "wadandevelopments",
-    1
+    "wadandevelopments"
    ],
    [
     "Aerobott",
     "Drones",
-    "aerobott_drone",
-    1
+    "aerobott_drone"
    ],
    [
     "Mini Films",
@@ -451,14 +530,18 @@
     "Mentorr Maven",
     "Film studio",
     "",
-    1
+    "mentorrmaven"
    ],
    [
     "Active Consultants",
     "Overseas recruitment",
     "",
-    1
+    "activehrd"
    ]
+  ],
+  "growing": [
+   "We are a new age company with a 360-degree approach.",
+   "We have been immensely growing with each client."
   ]
  },
  "podcast": {
@@ -477,7 +560,7 @@
     "Meet",
     "Our Hosts"
    ],
-   "line": "Your voice. Our AI-powered storytelling."
+   "line": "Aarav Vox is the main host. Every service has its own segment host."
   },
   "steps": {
    "title": [
@@ -517,6 +600,7 @@
     "Something Exceptional"
    ],
    "line": "Share your project details, and our team will get back to you within 24 hours."
-  }
+  },
+  "invite": "Book a consultation with Aarav Vox and the INU Media team."
  }
 }

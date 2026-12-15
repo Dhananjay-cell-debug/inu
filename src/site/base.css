@@ -2,7 +2,7 @@
 @font-face{font-family:Archivo;src:url('/home-assets/archivo.woff2') format('woff2');font-weight:100 900;font-display:swap}
 @font-face{font-family:'Playfair Display';src:url('/site-assets/playfair.woff2') format('woff2');font-weight:400 900;font-style:normal;font-display:swap}
 @font-face{font-family:'Playfair Display';src:url('/site-assets/playfair-italic.woff2') format('woff2');font-weight:400 900;font-style:italic;font-display:swap}
-:root{color-scheme:dark;--bg:#070706;--panel:#100e0c;--ink:#f5f1e8;--muted:#b9b5aa;--orange:#ff8a2b;--line:#2b2721;--ease:cubic-bezier(.22,1,.36,1);--page:clamp(20px,5.4vw,104px);--serif:'Playfair Display',Georgia,'Times New Roman',serif;--gap:clamp(76px,8.6vw,150px)}
+:root{color-scheme:dark;--bg:#070706;--panel:#100e0c;--ink:#f5f1e8;--muted:#b9b5aa;--orange:#ff8a2b;--line:#2b2721;--ease:cubic-bezier(.22,1,.36,1);--page:clamp(20px,5.4vw,104px);--serif:'Playfair Display',Georgia,'Times New Roman',serif;--gap:clamp(60px,6.2vw,112px)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:96px}
 html.lenis{height:auto;scroll-behavior:auto}

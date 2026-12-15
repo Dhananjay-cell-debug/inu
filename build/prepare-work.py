@@ -8,7 +8,6 @@ ig=lambda c:f'https://www.instagram.com/p/{c}/'
 # id, title, line, services, gallery group, source (feed code or file), clip, link, crop(l,t,r,b fractions)
 W_=[
 ('wadan','Wadan Developments','AI app film, Dubai Islands',[P],'ad-films',None,'wadan',ig('DSxNVSzEW_8')),
-('m4','M4 Group','Behind the scenes of a real estate film',[P],'brand-films',None,'m4-behind-the-scenes',ig('Dd59VzEpch_')),
 ('etnica-pink','Etnica','Fashion film and stills',[P],'brand-films',None,'etnica-pink-city',ig('DU3dml3CkUb')),
 ('pgl-batman','Pro Govinda League','Desi Batman, Season 4 film',[P,B],'ad-films',None,'pgl-batman',ig('DgFRsvzhTMP')),
 ('onix','Onix Renewable','CGI for an ad film',[P],'vfx','DPLt9GCiAJZ',None,ig('DPLt9GCiAJZ')),
@@ -69,7 +68,6 @@ W_=[
 ('pgl-two','Pro Govinda League','Season 4, day two',[B],'reels',None,'pgl-day-two',ig('Dcg13-Vov-S')),
 
 ('hosts','Masked hosts, in conversation','AI podcast set',[A],'ai','',"10-ai-podcast",'/ai-podcast'),
-('podcast-set','On the podcast set','Studio shoot',[A,PR],'brand-films','Dc3C-dAj6tj',None,ig('Dc3C-dAj6tj')),
 ('podcast-edit','Podcast clips','Short-format edit',[A],'reels',None,'podcast-edit',ig('De9Ffbxyj9d')),
 ('host-production','The production host','AI podcast episode',[A],'ai','',"02-production-vfx",'/ai-podcast'),
 ('host-influencer','The influencer host','AI podcast episode',[A],'ai','',"07-influencer-marketing",'/ai-podcast'),
@@ -92,7 +90,7 @@ if __name__=='__main__':
         if clip:
             f=next(p for p in (os.path.join(R,'clips',clip+'.mp4'),os.path.join(R,'ai',clip+'.mp4')) if os.path.exists(p)); fn=clip+'.mp4'
             shutil.copy(f,os.path.join(S,'media',fn)); item['clip']='site-media/'+fn
-            im=poster(f,{'aa-toh-sahi':6,'m4-behind-the-scenes':6.2,'pgl-day-one':9.5,'wadan':1,'devi-fashion-week':6.5,'rakul-showstopper':4,'etnica-plum':4,'pgl-day-two':4.5,'thea-frigga-friday':8,'podcast-edit':5,'skyrisers-bowlers':2.5,'pgl-batman':8,'etnica-pink-city':5}.get(clip,1.2))
+            im=poster(f,{'aa-toh-sahi':6,'pgl-day-one':9.5,'wadan':1,'devi-fashion-week':6.5,'rakul-showstopper':4,'etnica-plum':4,'pgl-day-two':4.5,'thea-frigga-friday':8,'podcast-edit':5,'skyrisers-bowlers':2.5,'pgl-batman':8,'etnica-pink-city':5}.get(clip,1.2))
         else:
             im=Image.open(os.path.join(R,srcf) if '/' in srcf else os.path.join(R,'feed',srcf+'.jpg')).convert('RGB'); im=trim(im)
             if srcf.endswith('-d.png'): im=im.crop((0,0,im.width,int(im.width*10/16)))
@@ -102,9 +100,7 @@ if __name__=='__main__':
     import glob
     for f in sorted(glob.glob(os.path.join(R,'ai','*.mp4'))):
         n=os.path.basename(f); shutil.copy(f,os.path.join(S,'media',n)); A_[n[3:-4]]={'clip':'site-media/'+n,'image':save(poster(f),'host-'+n[3:-4],[480,960])}
-    for n in ('hero','showreel'): shutil.copy(os.path.join(R,n+'.mp4'),os.path.join(S,'media',n+'.mp4'))
-    A_['hero']={'clip':'site-media/hero.mp4','image':save(poster(os.path.join(R,'hero.mp4'),.4),'hero',[800,1280])}
-    A_['showreel']={'clip':'site-media/showreel.mp4','image':save(poster(os.path.join(R,'showreel.mp4'),41.2),'showreel',[640,1280])}
+    # Home's film comes from prepare-hero.py, its .webm clips from prepare-clips.py
     C=os.path.join(R,'..','change-requests','2026-12-14','images')
     A_['masked-five']={'image':save(Image.open(os.path.join(C,'teaser.jpeg')).crop((0,0,1280,640)),'masked-five',[720,1280])}
     w=Image.open(os.path.join(C,'women.jpeg')).convert('RGB'); p=w.crop((820,930,920,1024)); w.paste(p.transpose(Image.FLIP_LEFT_RIGHT),(924,930)); A_['masked-three']={'image':save(w,'masked-three',[560,1024])}

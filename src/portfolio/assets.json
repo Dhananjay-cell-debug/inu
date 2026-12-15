@@ -32,5 +32,22 @@
    "width": 2161,
    "height": 890
   }
+ ],
+ "workstation": [
+  {
+   "src": "portfolio-assets/workstation-800.webp",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "src": "portfolio-assets/workstation-1500.webp",
+   "width": 1500,
+   "height": 1125
+  },
+  {
+   "src": "portfolio-assets/workstation-2300.webp",
+   "width": 2300,
+   "height": 1725
+  }
  ]
 }

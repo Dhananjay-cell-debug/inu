@@ -21,12 +21,19 @@ function shot(variants,place){
  const chosen=list[1]||list[0];
  return {src:chosen.src,full:list.at(-1).src,srcset:list.map(v=>`${v.src} ${v.width}w`).join(', '),width:chosen.width,height:chosen.height};
 }
-const clipUrl=src=>src?use('src/site/media/'+path.basename(src),'site-media'):'';
+/* The WebM is what pages name; its .mp4 twin gets the same address for browsers without WebM (pages.js swaps the ending). */
+const clipUrl=src=>{
+ if(!src)return '';
+ const base='src/site/media/'+path.basename(src).replace(/\.\w+$/,''),url=use(base+'.webm','site-media');
+ used.set(url.replace(/\.webm$/,'.mp4'),path.join(root,base+'.mp4'));
+ return url;
+};
 
 const siteAssets=read('src/site/assets.json');
 function resolve(){
  const services=read('src/services/content.json').services.items.map(({host,...s})=>({...s,image:shot(siteAssets[host].image,'site'),clip:clipUrl(siteAssets[host].clip)}));
  const projects=read('src/portfolio/content.json').projects.map(p=>({...p,image:shot(p.image,'site'),clip:clipUrl(p.clip)}));
- return {services,projects};
+ const posts=read('src/gallery/instagram.json').posts.map(p=>({...p,image:shot(p.image,'site'),clip:clipUrl(p.clip)}));
+ return {services,projects,posts};
 }
 module.exports={...draw,resolve,use,used,shot,clipUrl,siteAssets,read};

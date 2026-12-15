@@ -14,8 +14,9 @@ To put the same build into the local WordPress, run `SYNC WEBSITE TO WORDPRESS.p
 | What | File |
 | --- | --- |
 | Words of every page, menu, numbers, clients | `src/site/content.json` |
-| The ten services (text, what each includes, order, host clip) | `src/services/content.json` |
-| The work (59 pieces: title, line, services, gallery group, link, clip) | `src/portfolio/content.json` |
+| The ten services (text, what each includes, the named host and their line, order, host clip) | `src/services/content.json` |
+| The work (94 pieces: title, line, services, gallery group, link, clip) | `src/portfolio/content.json` |
+| The rest of INU's Instagram, shown only in the Gallery | `src/gallery/instagram.json` |
 | Contact details, form choices, questions | `src/talk/contact-content.json` |
 | Privacy text | `src/privacy/content.json` |
 | Page builder, header and footer | `build/render-site.js`, `src/site/shell.html` |
@@ -26,7 +27,11 @@ To put the same build into the local WordPress, run `SYNC WEBSITE TO WORDPRESS.p
 | Enquiry delivery | `api/contact.js` |
 
 A piece of work shows in the Portfolio row of every service in its `tags`; the first tag is its main one.
-`group` puts it on a Gallery wall. The WordPress plugin `inu-media-catalog` mirrors `lib/catalog.js` in PHP and
+`group` puts it on a Gallery wall. A click on any work goes straight to its Instagram post or website; only the podcast hosts open in the viewer.
+Every clip is a WebM with an .mp4 twin of the same name in `src/site/media/` (`build/prepare-clips.py`; Home's film: `build/prepare-hero.py`). Pages name the WebM; `pages.js` uses the twin where WebM does not play.
+Music and its button are off: set `music.on` to `true` in `src/site/content.json` and rebuild to bring both back.
+The M4 Group shoot and its crew must not appear anywhere (the check fails if they do).
+There is no showreel until INU supplies one. `build/prepare-gallery.py` was the one-off that made the Instagram pieces, client logos and team film. The WordPress plugin `inu-media-catalog` mirrors `lib/catalog.js` in PHP and
 reads the templates from `catalog.json`: change both together.
 
 Type: Playfair Display (headings, italic for the orange line) and Archivo (text). INU does not want a marker or brush face.

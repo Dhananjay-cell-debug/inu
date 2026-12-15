@@ -66,5 +66,75 @@
    "width": 900,
    "height": 1350
   }
+ ],
+ "hero-desk": [
+  {
+   "src": "services-assets/hero-desk-640.webp",
+   "width": 640,
+   "height": 352
+  },
+  {
+   "src": "services-assets/hero-desk-1200.webp",
+   "width": 1200,
+   "height": 660
+  },
+  {
+   "src": "services-assets/hero-desk-1800.webp",
+   "width": 1800,
+   "height": 990
+  }
+ ],
+ "chair": [
+  {
+   "src": "services-assets/chair-320.webp",
+   "width": 320,
+   "height": 414
+  },
+  {
+   "src": "services-assets/chair-640.webp",
+   "width": 640,
+   "height": 829
+  }
+ ],
+ "plant": [
+  {
+   "src": "services-assets/plant-240.webp",
+   "width": 240,
+   "height": 320
+  },
+  {
+   "src": "services-assets/plant-480.webp",
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "lamp": [
+  {
+   "src": "services-assets/lamp-200.webp",
+   "width": 200,
+   "height": 304
+  },
+  {
+   "src": "services-assets/lamp-400.webp",
+   "width": 400,
+   "height": 609
+  }
+ ],
+ "foreground-table": [
+  {
+   "src": "services-assets/foreground-table-800.webp",
+   "width": 800,
+   "height": 38
+  },
+  {
+   "src": "services-assets/foreground-table-1440.webp",
+   "width": 1440,
+   "height": 68
+  },
+  {
+   "src": "services-assets/foreground-table-2160.webp",
+   "width": 2160,
+   "height": 102
+  }
  ]
 }

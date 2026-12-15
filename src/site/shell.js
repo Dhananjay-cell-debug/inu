@@ -10,10 +10,11 @@
   const character = document.querySelector('.character-reveal');
   const grain = document.querySelector('#film-grain');
   const burn = document.querySelector('#film-burn');
-  const soundtrack = document.querySelector('#soundtrack');
-  const soundButton = document.querySelector('#sound-toggle');
-  const soundLabel = document.querySelector('#sound-label');
-  const soundStatus = document.querySelector('#sound-status');
+  // Music is switched in src/site/content.json (music.on). While it is off these stand-ins are never shown or played.
+  const soundtrack = document.querySelector('#soundtrack') || new Audio();
+  const soundButton = document.querySelector('#sound-toggle') || document.createElement('button');
+  const soundLabel = document.querySelector('#sound-label') || document.createElement('span');
+  const soundStatus = document.querySelector('#sound-status') || document.createElement('p');
   const burnSound = new Audio();
   burnSound.preload = 'none';
   burnSound.volume = 0.26;
@@ -158,7 +159,7 @@
     finally{audioPending=false;}
   }
   soundButton.addEventListener('click',()=>setSound(!soundEnabled));
-  if(remembered())setSound(true,true);
+  if(content.music.on&&remembered())setSound(true,true);
   /* A hidden tab parks the *visuals* only. The soundtrack keeps running: the
      user asked for it to stop on their command and on nothing else. */
   document.addEventListener('visibilitychange',()=>{

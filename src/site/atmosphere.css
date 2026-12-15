@@ -60,7 +60,11 @@
 .footer-legal a:hover,.footer-legal button:hover{color:var(--orange)}
 
 @media (max-width:860px){
-  .cookie-bar-inner{flex-direction:column;align-items:flex-start;gap:16px;padding:18px 0}
+  .cookie-bar-inner{flex-direction:column;align-items:flex-start;gap:12px;padding:14px 0}
+  .cookie-bar p{font-size:13px;line-height:1.5;padding-right:34px}
+  .cookie-bar .cookie-actions{display:grid;grid-template-columns:1fr 1.45fr 1.2fr;gap:8px;width:100%}
+  .cookie-bar .cookie-actions button:not(.cookie-dismiss){padding:0 4px;min-height:44px;font-size:14px;white-space:nowrap}
+  .cookie-bar .cookie-dismiss{position:absolute;top:2px;right:-12px}
   .cookie-actions{margin-left:0;flex-wrap:wrap}
   .cookie-panel-inner{padding:26px 22px 24px}
   .socials{gap:.85rem}
