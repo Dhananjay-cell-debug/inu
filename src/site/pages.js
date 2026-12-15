@@ -31,7 +31,15 @@
         } else clips.get(target)?.pause();
       }
     }, { threshold: .35 });
-    document.querySelectorAll('[data-clip]').forEach(el => watch.observe(el));
+    /* Fetched a screen ahead, so a clip is ready by the time it is reached. */
+    const ahead = new IntersectionObserver(entries => {
+      for (const { target, isIntersecting } of entries) {
+        if (!isIntersecting) continue;
+        ahead.unobserve(target);
+        if (!clips.has(target)) clips.set(target, makeClip(target));
+      }
+    }, { rootMargin: '90% 0px' });
+    document.querySelectorAll('[data-clip]').forEach(el => { watch.observe(el); ahead.observe(el); });
     document.addEventListener('visibilitychange', () => {
       for (const [host, video] of clips) {
         if (document.hidden) video.pause();
